@@ -1,0 +1,2446 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "product 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "product 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "product 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "product 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "product 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "product 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "product 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "product 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sum 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding P 40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding R 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rounding S 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "level three",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gap P",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gap R",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gap S",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "middle 60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "middle 120",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature P 39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature P 40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature R 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature S 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order P 2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order R 2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order S 2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order P 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order R 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order S 4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order P 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order R 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order S 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order P 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order R 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order S 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P 101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplot12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Rplot12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot Pplotodd",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plot weight",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "Phundredhigh": {
+      "auxiliary": false,
+      "key": "Phundredhigh",
+      "note": "Exact upper bound for P at level 100",
+      "ratio": null,
+      "raw": "13.99381",
+      "tex": "13.99381",
+      "word": null
+    },
+    "Phundredlow": {
+      "auxiliary": false,
+      "key": "Phundredlow",
+      "note": "Exact lower bound for P at level 100",
+      "ratio": null,
+      "raw": "13.99378",
+      "tex": "13.99378",
+      "word": null
+    },
+    "Plarge2": {
+      "auxiliary": false,
+      "key": "Plarge2",
+      "note": "Numerical zero of the lowest coefficient for P at level 10^2",
+      "ratio": null,
+      "raw": "13.994",
+      "tex": "13.994",
+      "word": null
+    },
+    "Plarge20": {
+      "auxiliary": false,
+      "key": "Plarge20",
+      "note": "Numerical zero of the lowest coefficient for P at level 10^20",
+      "ratio": null,
+      "raw": "95.386",
+      "tex": "95.386",
+      "word": null
+    },
+    "Plarge4": {
+      "auxiliary": false,
+      "key": "Plarge4",
+      "note": "Numerical zero of the lowest coefficient for P at level 10^4",
+      "ratio": null,
+      "raw": "22.297",
+      "tex": "22.297",
+      "word": null
+    },
+    "Plarge8": {
+      "auxiliary": false,
+      "key": "Plarge8",
+      "note": "Numerical zero of the lowest coefficient for P at level 10^8",
+      "ratio": null,
+      "raw": "40.332",
+      "tex": "40.332",
+      "word": null
+    },
+    "Plargethree2": {
+      "auxiliary": false,
+      "key": "Plargethree2",
+      "note": "Expansion with the 1/log n term for P at level 10^2",
+      "ratio": null,
+      "raw": "13.601",
+      "tex": "13.601",
+      "word": null
+    },
+    "Plargethree20": {
+      "auxiliary": false,
+      "key": "Plargethree20",
+      "note": "Expansion with the 1/log n term for P at level 10^20",
+      "ratio": null,
+      "raw": "95.381",
+      "tex": "95.381",
+      "word": null
+    },
+    "Plargethree4": {
+      "auxiliary": false,
+      "key": "Plargethree4",
+      "note": "Expansion with the 1/log n term for P at level 10^4",
+      "ratio": null,
+      "raw": "22.193",
+      "tex": "22.193",
+      "word": null
+    },
+    "Plargethree8": {
+      "auxiliary": false,
+      "key": "Plargethree8",
+      "note": "Expansion with the 1/log n term for P at level 10^8",
+      "ratio": null,
+      "raw": "40.305",
+      "tex": "40.305",
+      "word": null
+    },
+    "Plargetwo2": {
+      "auxiliary": false,
+      "key": "Plargetwo2",
+      "note": "Two main terms of the expansion for P at level 10^2",
+      "ratio": null,
+      "raw": "12.365",
+      "tex": "12.365",
+      "word": null
+    },
+    "Plargetwo20": {
+      "auxiliary": false,
+      "key": "Plargetwo20",
+      "note": "Two main terms of the expansion for P at level 10^20",
+      "ratio": null,
+      "raw": "95.258",
+      "tex": "95.258",
+      "word": null
+    },
+    "Plargetwo4": {
+      "auxiliary": false,
+      "key": "Plargetwo4",
+      "note": "Two main terms of the expansion for P at level 10^4",
+      "ratio": null,
+      "raw": "21.575",
+      "tex": "21.575",
+      "word": null
+    },
+    "Plargetwo8": {
+      "auxiliary": false,
+      "key": "Plargetwo8",
+      "note": "Two main terms of the expansion for P at level 10^8",
+      "ratio": null,
+      "raw": "39.996",
+      "tex": "39.996",
+      "word": null
+    },
+    "Pleast": {
+      "auxiliary": false,
+      "key": "Pleast",
+      "note": "Tested level with the smallest critical dimension",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": null
+    },
+    "Pplot10": {
+      "auxiliary": false,
+      "key": "Pplot10",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^10",
+      "ratio": null,
+      "raw": "49.4707",
+      "tex": "49.4707",
+      "word": null
+    },
+    "Pplot11": {
+      "auxiliary": false,
+      "key": "Pplot11",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^11",
+      "ratio": null,
+      "raw": "54.0504",
+      "tex": "54.0504",
+      "word": null
+    },
+    "Pplot12": {
+      "auxiliary": false,
+      "key": "Pplot12",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^12",
+      "ratio": null,
+      "raw": "58.6346",
+      "tex": "58.6346",
+      "word": null
+    },
+    "Pplot2": {
+      "auxiliary": false,
+      "key": "Pplot2",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^2",
+      "ratio": null,
+      "raw": "13.9938",
+      "tex": "13.9938",
+      "word": null
+    },
+    "Pplot3": {
+      "auxiliary": false,
+      "key": "Pplot3",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^3",
+      "ratio": null,
+      "raw": "17.9764",
+      "tex": "17.9764",
+      "word": null
+    },
+    "Pplot4": {
+      "auxiliary": false,
+      "key": "Pplot4",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^4",
+      "ratio": null,
+      "raw": "22.2970",
+      "tex": "22.2970",
+      "word": null
+    },
+    "Pplot5": {
+      "auxiliary": false,
+      "key": "Pplot5",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^5",
+      "ratio": null,
+      "raw": "26.7422",
+      "tex": "26.7422",
+      "word": null
+    },
+    "Pplot6": {
+      "auxiliary": false,
+      "key": "Pplot6",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^6",
+      "ratio": null,
+      "raw": "31.2449",
+      "tex": "31.2449",
+      "word": null
+    },
+    "Pplot7": {
+      "auxiliary": false,
+      "key": "Pplot7",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^7",
+      "ratio": null,
+      "raw": "35.7789",
+      "tex": "35.7789",
+      "word": null
+    },
+    "Pplot8": {
+      "auxiliary": false,
+      "key": "Pplot8",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^8",
+      "ratio": null,
+      "raw": "40.3318",
+      "tex": "40.3318",
+      "word": null
+    },
+    "Pplot9": {
+      "auxiliary": false,
+      "key": "Pplot9",
+      "note": "Plotted numerical zero of the spin-1 coefficient of P at level 10^9",
+      "ratio": null,
+      "raw": "44.8971",
+      "tex": "44.8971",
+      "word": null
+    },
+    "Pplotodd": {
+      "auxiliary": false,
+      "key": "Pplotodd",
+      "note": "Plotted numerical zero of the spin-0 coefficient of P at level 10^8 + 1",
+      "ratio": null,
+      "raw": "40.3318",
+      "tex": "40.3318",
+      "word": null
+    },
+    "Psmall10": {
+      "auxiliary": false,
+      "key": "Psmall10",
+      "note": "Critical dimension of P at level 10, above 182407/16384 and at most 22801/2048",
+      "ratio": null,
+      "raw": "11.13",
+      "tex": "11.13",
+      "word": null
+    },
+    "Psmall11": {
+      "auxiliary": false,
+      "key": "Psmall11",
+      "note": "Critical dimension of P at level 11, above 44725/4096 and at most 178901/16384",
+      "ratio": null,
+      "raw": "10.92",
+      "tex": "10.92",
+      "word": null
+    },
+    "Psmall12": {
+      "auxiliary": false,
+      "key": "Psmall12",
+      "note": "Critical dimension of P at level 12, above 184679/16384 and at most 23085/2048",
+      "ratio": null,
+      "raw": "11.27",
+      "tex": "11.27",
+      "word": null
+    },
+    "Psmall13": {
+      "auxiliary": false,
+      "key": "Psmall13",
+      "note": "Critical dimension of P at level 13, above 90931/8192 and at most 181863/16384",
+      "ratio": null,
+      "raw": "11.10",
+      "tex": "11.10",
+      "word": null
+    },
+    "Psmall14": {
+      "auxiliary": false,
+      "key": "Psmall14",
+      "note": "Critical dimension of P at level 14, above 23361/2048 and at most 186889/16384",
+      "ratio": null,
+      "raw": "11.41",
+      "tex": "11.41",
+      "word": null
+    },
+    "Psmall15": {
+      "auxiliary": false,
+      "key": "Psmall15",
+      "note": "Critical dimension of P at level 15, above 184535/16384 and at most 23067/2048",
+      "ratio": null,
+      "raw": "11.26",
+      "tex": "11.26",
+      "word": null
+    },
+    "Psmall16": {
+      "auxiliary": false,
+      "key": "Psmall16",
+      "note": "Critical dimension of P at level 16, above 47247/4096 and at most 188989/16384",
+      "ratio": null,
+      "raw": "11.53",
+      "tex": "11.53",
+      "word": null
+    },
+    "Psmall17": {
+      "auxiliary": false,
+      "key": "Psmall17",
+      "note": "Critical dimension of P at level 17, above 186969/16384 and at most 93485/8192",
+      "ratio": null,
+      "raw": "11.41",
+      "tex": "11.41",
+      "word": null
+    },
+    "Psmall18": {
+      "auxiliary": false,
+      "key": "Psmall18",
+      "note": "Critical dimension of P at level 18, above 47743/4096 and at most 190973/16384",
+      "ratio": null,
+      "raw": "11.66",
+      "tex": "11.66",
+      "word": null
+    },
+    "Psmall19": {
+      "auxiliary": false,
+      "key": "Psmall19",
+      "note": "Critical dimension of P at level 19, above 94601/8192 and at most 189203/16384",
+      "ratio": null,
+      "raw": "11.55",
+      "tex": "11.55",
+      "word": null
+    },
+    "Psmall20": {
+      "auxiliary": false,
+      "key": "Psmall20",
+      "note": "Critical dimension of P at level 20, above 192841/16384 and at most 96421/8192",
+      "ratio": null,
+      "raw": "11.77",
+      "tex": "11.77",
+      "word": null
+    },
+    "Psmall21": {
+      "auxiliary": false,
+      "key": "Psmall21",
+      "note": "Critical dimension of P at level 21, above 191267/16384 and at most 47817/4096",
+      "ratio": null,
+      "raw": "11.67",
+      "tex": "11.67",
+      "word": null
+    },
+    "Psmall22": {
+      "auxiliary": false,
+      "key": "Psmall22",
+      "note": "Critical dimension of P at level 22, above 194605/16384 and at most 97303/8192",
+      "ratio": null,
+      "raw": "11.88",
+      "tex": "11.88",
+      "word": null
+    },
+    "Psmall23": {
+      "auxiliary": false,
+      "key": "Psmall23",
+      "note": "Critical dimension of P at level 23, above 193187/16384 and at most 48297/4096",
+      "ratio": null,
+      "raw": "11.79",
+      "tex": "11.79",
+      "word": null
+    },
+    "Psmall24": {
+      "auxiliary": false,
+      "key": "Psmall24",
+      "note": "Critical dimension of P at level 24, above 196271/16384 and at most 12267/1024",
+      "ratio": null,
+      "raw": "11.98",
+      "tex": "11.98",
+      "word": null
+    },
+    "Psmall25": {
+      "auxiliary": false,
+      "key": "Psmall25",
+      "note": "Critical dimension of P at level 25, above 194981/16384 and at most 97491/8192",
+      "ratio": null,
+      "raw": "11.90",
+      "tex": "11.90",
+      "word": null
+    },
+    "Psmall26": {
+      "auxiliary": false,
+      "key": "Psmall26",
+      "note": "Critical dimension of P at level 26, above 24731/2048 and at most 197849/16384",
+      "ratio": null,
+      "raw": "12.08",
+      "tex": "12.08",
+      "word": null
+    },
+    "Psmall27": {
+      "auxiliary": false,
+      "key": "Psmall27",
+      "note": "Critical dimension of P at level 27, above 196665/16384 and at most 98333/8192",
+      "ratio": null,
+      "raw": "12.00",
+      "tex": "12.00",
+      "word": null
+    },
+    "Psmall28": {
+      "auxiliary": false,
+      "key": "Psmall28",
+      "note": "Critical dimension of P at level 28, above 199345/16384 and at most 99673/8192",
+      "ratio": null,
+      "raw": "12.17",
+      "tex": "12.17",
+      "word": null
+    },
+    "Psmall29": {
+      "auxiliary": false,
+      "key": "Psmall29",
+      "note": "Critical dimension of P at level 29, above 49563/4096 and at most 198253/16384",
+      "ratio": null,
+      "raw": "12.10",
+      "tex": "12.10",
+      "word": null
+    },
+    "Psmall3": {
+      "auxiliary": false,
+      "key": "Psmall3",
+      "note": "Critical dimension of P at level 3, above 163839/16384 and at most 10",
+      "ratio": null,
+      "raw": "10.00",
+      "tex": "10.00",
+      "word": null
+    },
+    "Psmall30": {
+      "auxiliary": false,
+      "key": "Psmall30",
+      "note": "Critical dimension of P at level 30, above 200769/16384 and at most 100385/8192",
+      "ratio": null,
+      "raw": "12.25",
+      "tex": "12.25",
+      "word": null
+    },
+    "Psmall31": {
+      "auxiliary": false,
+      "key": "Psmall31",
+      "note": "Critical dimension of P at level 31, above 199753/16384 and at most 99877/8192",
+      "ratio": null,
+      "raw": "12.19",
+      "tex": "12.19",
+      "word": null
+    },
+    "Psmall32": {
+      "auxiliary": false,
+      "key": "Psmall32",
+      "note": "Critical dimension of P at level 32, above 101063/8192 and at most 202127/16384",
+      "ratio": null,
+      "raw": "12.34",
+      "tex": "12.34",
+      "word": null
+    },
+    "Psmall33": {
+      "auxiliary": false,
+      "key": "Psmall33",
+      "note": "Critical dimension of P at level 33, above 201177/16384 and at most 100589/8192",
+      "ratio": null,
+      "raw": "12.28",
+      "tex": "12.28",
+      "word": null
+    },
+    "Psmall34": {
+      "auxiliary": false,
+      "key": "Psmall34",
+      "note": "Critical dimension of P at level 34, above 101711/8192 and at most 203423/16384",
+      "ratio": null,
+      "raw": "12.42",
+      "tex": "12.42",
+      "word": null
+    },
+    "Psmall35": {
+      "auxiliary": false,
+      "key": "Psmall35",
+      "note": "Critical dimension of P at level 35, above 50633/4096 and at most 202533/16384",
+      "ratio": null,
+      "raw": "12.36",
+      "tex": "12.36",
+      "word": null
+    },
+    "Psmall36": {
+      "auxiliary": false,
+      "key": "Psmall36",
+      "note": "Critical dimension of P at level 36, above 204663/16384 and at most 25583/2048",
+      "ratio": null,
+      "raw": "12.49",
+      "tex": "12.49",
+      "word": null
+    },
+    "Psmall37": {
+      "auxiliary": false,
+      "key": "Psmall37",
+      "note": "Critical dimension of P at level 37, above 12739/1024 and at most 203825/16384",
+      "ratio": null,
+      "raw": "12.44",
+      "tex": "12.44",
+      "word": null
+    },
+    "Psmall38": {
+      "auxiliary": false,
+      "key": "Psmall38",
+      "note": "Critical dimension of P at level 38, above 51463/4096 and at most 205853/16384",
+      "ratio": null,
+      "raw": "12.56",
+      "tex": "12.56",
+      "word": null
+    },
+    "Psmall39": {
+      "auxiliary": false,
+      "key": "Psmall39",
+      "note": "Critical dimension of P at level 39, above 205059/16384 and at most 51265/4096",
+      "ratio": null,
+      "raw": "12.52",
+      "tex": "12.52",
+      "word": null
+    },
+    "Psmall4": {
+      "auxiliary": false,
+      "key": "Psmall4",
+      "note": "Critical dimension of P at level 4, above 180223/16384 and at most 11",
+      "ratio": null,
+      "raw": "11.00",
+      "tex": "11.00",
+      "word": null
+    },
+    "Psmall40": {
+      "auxiliary": false,
+      "key": "Psmall40",
+      "note": "Critical dimension of P at level 40, above 103497/8192 and at most 206995/16384",
+      "ratio": null,
+      "raw": "12.63",
+      "tex": "12.63",
+      "word": null
+    },
+    "Psmall5": {
+      "auxiliary": false,
+      "key": "Psmall5",
+      "note": "Critical dimension of P at level 5, above 167701/16384 and at most 83851/8192",
+      "ratio": null,
+      "raw": "10.24",
+      "tex": "10.24",
+      "word": null
+    },
+    "Psmall6": {
+      "auxiliary": false,
+      "key": "Psmall6",
+      "note": "Critical dimension of P at level 6, above 178657/16384 and at most 89329/8192",
+      "ratio": null,
+      "raw": "10.90",
+      "tex": "10.90",
+      "word": null
+    },
+    "Psmall7": {
+      "auxiliary": false,
+      "key": "Psmall7",
+      "note": "Critical dimension of P at level 7, above 85927/8192 and at most 171855/16384",
+      "ratio": null,
+      "raw": "10.49",
+      "tex": "10.49",
+      "word": null
+    },
+    "Psmall8": {
+      "auxiliary": false,
+      "key": "Psmall8",
+      "note": "Critical dimension of P at level 8, above 180223/16384 and at most 11",
+      "ratio": null,
+      "raw": "11.00",
+      "tex": "11.00",
+      "word": null
+    },
+    "Psmall9": {
+      "auxiliary": false,
+      "key": "Psmall9",
+      "note": "Critical dimension of P at level 9, above 175587/16384 and at most 43897/4096",
+      "ratio": null,
+      "raw": "10.72",
+      "tex": "10.72",
+      "word": null
+    },
+    "Rlarge2": {
+      "auxiliary": false,
+      "key": "Rlarge2",
+      "note": "Numerical zero of the lowest coefficient for R at level 10^2",
+      "ratio": null,
+      "raw": "23.806",
+      "tex": "23.806",
+      "word": null
+    },
+    "Rlarge20": {
+      "auxiliary": false,
+      "key": "Rlarge20",
+      "note": "Numerical zero of the lowest coefficient for R at level 10^20",
+      "ratio": null,
+      "raw": "188.638",
+      "tex": "188.638",
+      "word": null
+    },
+    "Rlarge4": {
+      "auxiliary": false,
+      "key": "Rlarge4",
+      "note": "Numerical zero of the lowest coefficient for R at level 10^4",
+      "ratio": null,
+      "raw": "41.716",
+      "tex": "41.716",
+      "word": null
+    },
+    "Rlarge8": {
+      "auxiliary": false,
+      "key": "Rlarge8",
+      "note": "Numerical zero of the lowest coefficient for R at level 10^8",
+      "ratio": null,
+      "raw": "78.291",
+      "tex": "78.291",
+      "word": null
+    },
+    "Rlargethree2": {
+      "auxiliary": false,
+      "key": "Rlargethree2",
+      "note": "Expansion with the 1/log n term for R at level 10^2",
+      "ratio": null,
+      "raw": "23.966",
+      "tex": "23.966",
+      "word": null
+    },
+    "Rlargethree20": {
+      "auxiliary": false,
+      "key": "Rlargethree20",
+      "note": "Expansion with the 1/log n term for R at level 10^20",
+      "ratio": null,
+      "raw": "188.639",
+      "tex": "188.639",
+      "word": null
+    },
+    "Rlargethree4": {
+      "auxiliary": false,
+      "key": "Rlargethree4",
+      "note": "Expansion with the 1/log n term for R at level 10^4",
+      "ratio": null,
+      "raw": "41.768",
+      "tex": "41.768",
+      "word": null
+    },
+    "Rlargethree8": {
+      "auxiliary": false,
+      "key": "Rlargethree8",
+      "note": "Expansion with the 1/log n term for R at level 10^8",
+      "ratio": null,
+      "raw": "78.301",
+      "tex": "78.301",
+      "word": null
+    },
+    "Rlargetwo2": {
+      "auxiliary": false,
+      "key": "Rlargetwo2",
+      "note": "Two main terms of the expansion for R at level 10^2",
+      "ratio": null,
+      "raw": "22.730",
+      "tex": "22.730",
+      "word": null
+    },
+    "Rlargetwo20": {
+      "auxiliary": false,
+      "key": "Rlargetwo20",
+      "note": "Two main terms of the expansion for R at level 10^20",
+      "ratio": null,
+      "raw": "188.516",
+      "tex": "188.516",
+      "word": null
+    },
+    "Rlargetwo4": {
+      "auxiliary": false,
+      "key": "Rlargetwo4",
+      "note": "Two main terms of the expansion for R at level 10^4",
+      "ratio": null,
+      "raw": "41.150",
+      "tex": "41.150",
+      "word": null
+    },
+    "Rlargetwo8": {
+      "auxiliary": false,
+      "key": "Rlargetwo8",
+      "note": "Two main terms of the expansion for R at level 10^8",
+      "ratio": null,
+      "raw": "77.992",
+      "tex": "77.992",
+      "word": null
+    },
+    "Rleast": {
+      "auxiliary": false,
+      "key": "Rleast",
+      "note": "Tested level with the smallest critical dimension",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": null
+    },
+    "Rplot10": {
+      "auxiliary": false,
+      "key": "Rplot10",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^10",
+      "ratio": null,
+      "raw": "96.6540",
+      "tex": "96.6540",
+      "word": null
+    },
+    "Rplot11": {
+      "auxiliary": false,
+      "key": "Rplot11",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^11",
+      "ratio": null,
+      "raw": "105.8430",
+      "tex": "105.8430",
+      "word": null
+    },
+    "Rplot12": {
+      "auxiliary": false,
+      "key": "Rplot12",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^12",
+      "ratio": null,
+      "raw": "115.0354",
+      "tex": "115.0354",
+      "word": null
+    },
+    "Rplot2": {
+      "auxiliary": false,
+      "key": "Rplot2",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^2",
+      "ratio": null,
+      "raw": "23.8059",
+      "tex": "23.8059",
+      "word": null
+    },
+    "Rplot3": {
+      "auxiliary": false,
+      "key": "Rplot3",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^3",
+      "ratio": null,
+      "raw": "32.6724",
+      "tex": "32.6724",
+      "word": null
+    },
+    "Rplot4": {
+      "auxiliary": false,
+      "key": "Rplot4",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^4",
+      "ratio": null,
+      "raw": "41.7163",
+      "tex": "41.7163",
+      "word": null
+    },
+    "Rplot5": {
+      "auxiliary": false,
+      "key": "Rplot5",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^5",
+      "ratio": null,
+      "raw": "50.8243",
+      "tex": "50.8243",
+      "word": null
+    },
+    "Rplot6": {
+      "auxiliary": false,
+      "key": "Rplot6",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^6",
+      "ratio": null,
+      "raw": "59.9634",
+      "tex": "59.9634",
+      "word": null
+    },
+    "Rplot7": {
+      "auxiliary": false,
+      "key": "Rplot7",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^7",
+      "ratio": null,
+      "raw": "69.1212",
+      "tex": "69.1212",
+      "word": null
+    },
+    "Rplot8": {
+      "auxiliary": false,
+      "key": "Rplot8",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^8",
+      "ratio": null,
+      "raw": "78.2911",
+      "tex": "78.2911",
+      "word": null
+    },
+    "Rplot9": {
+      "auxiliary": false,
+      "key": "Rplot9",
+      "note": "Plotted numerical zero of the spin-0 coefficient of R at level 10^9",
+      "ratio": null,
+      "raw": "87.4695",
+      "tex": "87.4695",
+      "word": null
+    },
+    "Rsmall10": {
+      "auxiliary": false,
+      "key": "Rsmall10",
+      "note": "Critical dimension of R at level 10, above 125539/8192 and at most 251079/16384",
+      "ratio": null,
+      "raw": "15.32",
+      "tex": "15.32",
+      "word": null
+    },
+    "Rsmall11": {
+      "auxiliary": false,
+      "key": "Rsmall11",
+      "note": "Critical dimension of R at level 11, above 256927/16384 and at most 8029/512",
+      "ratio": null,
+      "raw": "15.68",
+      "tex": "15.68",
+      "word": null
+    },
+    "Rsmall12": {
+      "auxiliary": false,
+      "key": "Rsmall12",
+      "note": "Critical dimension of R at level 12, above 262235/16384 and at most 65559/4096",
+      "ratio": null,
+      "raw": "16.01",
+      "tex": "16.01",
+      "word": null
+    },
+    "Rsmall13": {
+      "auxiliary": false,
+      "key": "Rsmall13",
+      "note": "Critical dimension of R at level 13, above 267079/16384 and at most 33385/2048",
+      "ratio": null,
+      "raw": "16.30",
+      "tex": "16.30",
+      "word": null
+    },
+    "Rsmall14": {
+      "auxiliary": false,
+      "key": "Rsmall14",
+      "note": "Critical dimension of R at level 14, above 67883/4096 and at most 271533/16384",
+      "ratio": null,
+      "raw": "16.57",
+      "tex": "16.57",
+      "word": null
+    },
+    "Rsmall15": {
+      "auxiliary": false,
+      "key": "Rsmall15",
+      "note": "Critical dimension of R at level 15, above 275655/16384 and at most 34457/2048",
+      "ratio": null,
+      "raw": "16.82",
+      "tex": "16.82",
+      "word": null
+    },
+    "Rsmall16": {
+      "auxiliary": false,
+      "key": "Rsmall16",
+      "note": "Critical dimension of R at level 16, above 279495/16384 and at most 34937/2048",
+      "ratio": null,
+      "raw": "17.06",
+      "tex": "17.06",
+      "word": null
+    },
+    "Rsmall17": {
+      "auxiliary": false,
+      "key": "Rsmall17",
+      "note": "Critical dimension of R at level 17, above 283093/16384 and at most 141547/8192",
+      "ratio": null,
+      "raw": "17.28",
+      "tex": "17.28",
+      "word": null
+    },
+    "Rsmall18": {
+      "auxiliary": false,
+      "key": "Rsmall18",
+      "note": "Critical dimension of R at level 18, above 286481/16384 and at most 143241/8192",
+      "ratio": null,
+      "raw": "17.49",
+      "tex": "17.49",
+      "word": null
+    },
+    "Rsmall19": {
+      "auxiliary": false,
+      "key": "Rsmall19",
+      "note": "Critical dimension of R at level 19, above 144841/8192 and at most 289683/16384",
+      "ratio": null,
+      "raw": "17.68",
+      "tex": "17.68",
+      "word": null
+    },
+    "Rsmall20": {
+      "auxiliary": false,
+      "key": "Rsmall20",
+      "note": "Critical dimension of R at level 20, above 292719/16384 and at most 18295/1024",
+      "ratio": null,
+      "raw": "17.87",
+      "tex": "17.87",
+      "word": null
+    },
+    "Rsmall3": {
+      "auxiliary": false,
+      "key": "Rsmall3",
+      "note": "Critical dimension of R at level 3, above 51847/4096 and at most 207389/16384",
+      "ratio": null,
+      "raw": "12.66",
+      "tex": "12.66",
+      "word": null
+    },
+    "Rsmall4": {
+      "auxiliary": false,
+      "key": "Rsmall4",
+      "note": "Critical dimension of R at level 4, above 51377/4096 and at most 205509/16384",
+      "ratio": null,
+      "raw": "12.54",
+      "tex": "12.54",
+      "word": null
+    },
+    "Rsmall5": {
+      "auxiliary": false,
+      "key": "Rsmall5",
+      "note": "Critical dimension of R at level 5, above 13293/1024 and at most 212689/16384",
+      "ratio": null,
+      "raw": "12.98",
+      "tex": "12.98",
+      "word": null
+    },
+    "Rsmall6": {
+      "auxiliary": false,
+      "key": "Rsmall6",
+      "note": "Critical dimension of R at level 6, above 110615/8192 and at most 221231/16384",
+      "ratio": null,
+      "raw": "13.50",
+      "tex": "13.50",
+      "word": null
+    },
+    "Rsmall7": {
+      "auxiliary": false,
+      "key": "Rsmall7",
+      "note": "Critical dimension of R at level 7, above 229631/16384 and at most 897/64",
+      "ratio": null,
+      "raw": "14.02",
+      "tex": "14.02",
+      "word": null
+    },
+    "Rsmall8": {
+      "auxiliary": false,
+      "key": "Rsmall8",
+      "note": "Critical dimension of R at level 8, above 118731/8192 and at most 237463/16384",
+      "ratio": null,
+      "raw": "14.49",
+      "tex": "14.49",
+      "word": null
+    },
+    "Rsmall9": {
+      "auxiliary": false,
+      "key": "Rsmall9",
+      "note": "Critical dimension of R at level 9, above 122305/8192 and at most 244611/16384",
+      "ratio": null,
+      "raw": "14.93",
+      "tex": "14.93",
+      "word": null
+    },
+    "Slarge2": {
+      "auxiliary": false,
+      "key": "Slarge2",
+      "note": "Numerical zero of the lowest coefficient for S at level 10^2",
+      "ratio": null,
+      "raw": "23.825",
+      "tex": "23.825",
+      "word": null
+    },
+    "Slarge20": {
+      "auxiliary": false,
+      "key": "Slarge20",
+      "note": "Numerical zero of the lowest coefficient for S at level 10^20",
+      "ratio": null,
+      "raw": "188.638",
+      "tex": "188.638",
+      "word": null
+    },
+    "Slarge4": {
+      "auxiliary": false,
+      "key": "Slarge4",
+      "note": "Numerical zero of the lowest coefficient for S at level 10^4",
+      "ratio": null,
+      "raw": "41.716",
+      "tex": "41.716",
+      "word": null
+    },
+    "Slarge8": {
+      "auxiliary": false,
+      "key": "Slarge8",
+      "note": "Numerical zero of the lowest coefficient for S at level 10^8",
+      "ratio": null,
+      "raw": "78.291",
+      "tex": "78.291",
+      "word": null
+    },
+    "Slargethree2": {
+      "auxiliary": false,
+      "key": "Slargethree2",
+      "note": "Expansion with the 1/log n term for S at level 10^2",
+      "ratio": null,
+      "raw": "23.966",
+      "tex": "23.966",
+      "word": null
+    },
+    "Slargethree20": {
+      "auxiliary": false,
+      "key": "Slargethree20",
+      "note": "Expansion with the 1/log n term for S at level 10^20",
+      "ratio": null,
+      "raw": "188.639",
+      "tex": "188.639",
+      "word": null
+    },
+    "Slargethree4": {
+      "auxiliary": false,
+      "key": "Slargethree4",
+      "note": "Expansion with the 1/log n term for S at level 10^4",
+      "ratio": null,
+      "raw": "41.768",
+      "tex": "41.768",
+      "word": null
+    },
+    "Slargethree8": {
+      "auxiliary": false,
+      "key": "Slargethree8",
+      "note": "Expansion with the 1/log n term for S at level 10^8",
+      "ratio": null,
+      "raw": "78.301",
+      "tex": "78.301",
+      "word": null
+    },
+    "Slargetwo2": {
+      "auxiliary": false,
+      "key": "Slargetwo2",
+      "note": "Two main terms of the expansion for S at level 10^2",
+      "ratio": null,
+      "raw": "22.730",
+      "tex": "22.730",
+      "word": null
+    },
+    "Slargetwo20": {
+      "auxiliary": false,
+      "key": "Slargetwo20",
+      "note": "Two main terms of the expansion for S at level 10^20",
+      "ratio": null,
+      "raw": "188.516",
+      "tex": "188.516",
+      "word": null
+    },
+    "Slargetwo4": {
+      "auxiliary": false,
+      "key": "Slargetwo4",
+      "note": "Two main terms of the expansion for S at level 10^4",
+      "ratio": null,
+      "raw": "41.150",
+      "tex": "41.150",
+      "word": null
+    },
+    "Slargetwo8": {
+      "auxiliary": false,
+      "key": "Slargetwo8",
+      "note": "Two main terms of the expansion for S at level 10^8",
+      "ratio": null,
+      "raw": "77.992",
+      "tex": "77.992",
+      "word": null
+    },
+    "Sleast": {
+      "auxiliary": false,
+      "key": "Sleast",
+      "note": "Tested level with the smallest critical dimension",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": null
+    },
+    "Ssmall10": {
+      "auxiliary": false,
+      "key": "Ssmall10",
+      "note": "Critical dimension of S at level 10, above 254293/16384 and at most 127147/8192",
+      "ratio": null,
+      "raw": "15.52",
+      "tex": "15.52",
+      "word": null
+    },
+    "Ssmall11": {
+      "auxiliary": false,
+      "key": "Ssmall11",
+      "note": "Critical dimension of S at level 11, above 259853/16384 and at most 129927/8192",
+      "ratio": null,
+      "raw": "15.86",
+      "tex": "15.86",
+      "word": null
+    },
+    "Ssmall12": {
+      "auxiliary": false,
+      "key": "Ssmall12",
+      "note": "Critical dimension of S at level 12, above 264915/16384 and at most 66229/4096",
+      "ratio": null,
+      "raw": "16.17",
+      "tex": "16.17",
+      "word": null
+    },
+    "Ssmall13": {
+      "auxiliary": false,
+      "key": "Ssmall13",
+      "note": "Critical dimension of S at level 13, above 269549/16384 and at most 134775/8192",
+      "ratio": null,
+      "raw": "16.45",
+      "tex": "16.45",
+      "word": null
+    },
+    "Ssmall14": {
+      "auxiliary": false,
+      "key": "Ssmall14",
+      "note": "Critical dimension of S at level 14, above 136911/8192 and at most 273823/16384",
+      "ratio": null,
+      "raw": "16.71",
+      "tex": "16.71",
+      "word": null
+    },
+    "Ssmall15": {
+      "auxiliary": false,
+      "key": "Ssmall15",
+      "note": "Critical dimension of S at level 15, above 69447/4096 and at most 277789/16384",
+      "ratio": null,
+      "raw": "16.95",
+      "tex": "16.95",
+      "word": null
+    },
+    "Ssmall16": {
+      "auxiliary": false,
+      "key": "Ssmall16",
+      "note": "Critical dimension of S at level 16, above 281493/16384 and at most 140747/8192",
+      "ratio": null,
+      "raw": "17.18",
+      "tex": "17.18",
+      "word": null
+    },
+    "Ssmall17": {
+      "auxiliary": false,
+      "key": "Ssmall17",
+      "note": "Critical dimension of S at level 17, above 71243/4096 and at most 284973/16384",
+      "ratio": null,
+      "raw": "17.39",
+      "tex": "17.39",
+      "word": null
+    },
+    "Ssmall18": {
+      "auxiliary": false,
+      "key": "Ssmall18",
+      "note": "Critical dimension of S at level 18, above 288253/16384 and at most 144127/8192",
+      "ratio": null,
+      "raw": "17.59",
+      "tex": "17.59",
+      "word": null
+    },
+    "Ssmall19": {
+      "auxiliary": false,
+      "key": "Ssmall19",
+      "note": "Critical dimension of S at level 19, above 291361/16384 and at most 145681/8192",
+      "ratio": null,
+      "raw": "17.78",
+      "tex": "17.78",
+      "word": null
+    },
+    "Ssmall20": {
+      "auxiliary": false,
+      "key": "Ssmall20",
+      "note": "Critical dimension of S at level 20, above 294313/16384 and at most 147157/8192",
+      "ratio": null,
+      "raw": "17.96",
+      "tex": "17.96",
+      "word": null
+    },
+    "Ssmall3": {
+      "auxiliary": false,
+      "key": "Ssmall3",
+      "note": "Critical dimension of S at level 3, above 215075/16384 and at most 53769/4096",
+      "ratio": null,
+      "raw": "13.13",
+      "tex": "13.13",
+      "word": null
+    },
+    "Ssmall4": {
+      "auxiliary": false,
+      "key": "Ssmall4",
+      "note": "Critical dimension of S at level 4, above 13251/1024 and at most 212017/16384",
+      "ratio": null,
+      "raw": "12.94",
+      "tex": "12.94",
+      "word": null
+    },
+    "Ssmall5": {
+      "auxiliary": false,
+      "key": "Ssmall5",
+      "note": "Critical dimension of S at level 5, above 218331/16384 and at most 54583/4096",
+      "ratio": null,
+      "raw": "13.33",
+      "tex": "13.33",
+      "word": null
+    },
+    "Ssmall6": {
+      "auxiliary": false,
+      "key": "Ssmall6",
+      "note": "Critical dimension of S at level 6, above 56549/4096 and at most 226197/16384",
+      "ratio": null,
+      "raw": "13.81",
+      "tex": "13.81",
+      "word": null
+    },
+    "Ssmall7": {
+      "auxiliary": false,
+      "key": "Ssmall7",
+      "note": "Critical dimension of S at level 7, above 58511/4096 and at most 234045/16384",
+      "ratio": null,
+      "raw": "14.28",
+      "tex": "14.28",
+      "word": null
+    },
+    "Ssmall8": {
+      "auxiliary": false,
+      "key": "Ssmall8",
+      "note": "Critical dimension of S at level 8, above 120705/8192 and at most 241411/16384",
+      "ratio": null,
+      "raw": "14.73",
+      "tex": "14.73",
+      "word": null
+    },
+    "Ssmall9": {
+      "auxiliary": false,
+      "key": "Ssmall9",
+      "note": "Critical dimension of S at level 9, above 124081/8192 and at most 248163/16384",
+      "ratio": null,
+      "raw": "15.15",
+      "tex": "15.15",
+      "word": null
+    },
+    "constant": {
+      "auxiliary": false,
+      "key": "constant",
+      "note": "Twice the sum of zeta(2) and zeta(3)",
+      "ratio": null,
+      "raw": "5.694",
+      "tex": "5.694",
+      "word": null
+    },
+    "lastEleven": {
+      "auxiliary": false,
+      "key": "lastEleven",
+      "note": "Last tested level of P not positive in dimension 11",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": null
+    },
+    "lastTwelve": {
+      "auxiliary": false,
+      "key": "lastTwelve",
+      "note": "Last tested level of P not positive in dimension 12",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": null
+    },
+    "level26": {
+      "auxiliary": false,
+      "key": "level26",
+      "note": "exp(12 - gamma) in units of 10^4",
+      "ratio": null,
+      "raw": "91380",
+      "tex": "9.1",
+      "word": null
+    },
+    "middlefirst": {
+      "auxiliary": false,
+      "key": "middlefirst",
+      "note": "Level of P at which 7 spins in the range of the middle-spin estimate, from 1 to 13, have a coefficient that is not positive",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": null
+    },
+    "middlesecond": {
+      "auxiliary": false,
+      "key": "middlesecond",
+      "note": "Level of P at which 13 spins in the range of the middle-spin estimate, from 3 to 27, have a coefficient that is not positive",
+      "ratio": null,
+      "raw": "120",
+      "tex": "120",
+      "word": null
+    },
+    "old26": {
+      "auxiliary": false,
+      "key": "old26",
+      "note": "exp(12 gamma) in units of 10^3",
+      "ratio": null,
+      "raw": "1019",
+      "tex": "1.0",
+      "word": null
+    },
+    "overP": {
+      "auxiliary": false,
+      "key": "overP",
+      "note": "Last tested level at which the critical dimension of P exceeds 2k log n + 6",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": null
+    },
+    "overR": {
+      "auxiliary": false,
+      "key": "overR",
+      "note": "Last tested level at which the critical dimension of R exceeds 2k log n + 6",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": null
+    },
+    "overS": {
+      "auxiliary": false,
+      "key": "overS",
+      "note": "Last tested level at which the critical dimension of S exceeds 2k log n + 6",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": null
+    },
+    "weightplot0": {
+      "auxiliary": false,
+      "key": "weightplot0",
+      "note": "Plotted weight of spin 40000 at s = 0.0",
+      "ratio": null,
+      "raw": "1.0000",
+      "tex": "1.0000",
+      "word": null
+    },
+    "weightplot1": {
+      "auxiliary": false,
+      "key": "weightplot1",
+      "note": "Plotted weight of spin 40000 at s = 0.5",
+      "ratio": null,
+      "raw": "0.6556",
+      "tex": "0.6556",
+      "word": null
+    },
+    "weightplot2": {
+      "auxiliary": false,
+      "key": "weightplot2",
+      "note": "Plotted weight of spin 40000 at s = 1.0",
+      "ratio": null,
+      "raw": "0.4258",
+      "tex": "0.4258",
+      "word": null
+    },
+    "weightplot3": {
+      "auxiliary": false,
+      "key": "weightplot3",
+      "note": "Plotted weight of spin 40000 at s = 1.5",
+      "ratio": null,
+      "raw": "0.2737",
+      "tex": "0.2737",
+      "word": null
+    },
+    "weightplot4": {
+      "auxiliary": false,
+      "key": "weightplot4",
+      "note": "Plotted weight of spin 40000 at s = 2.0",
+      "ratio": null,
+      "raw": "0.1740",
+      "tex": "0.1740",
+      "word": null
+    }
+  }
+}
