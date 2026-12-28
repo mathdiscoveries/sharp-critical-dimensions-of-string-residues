@@ -1,0 +1,177 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "The lowest spin fails first: critical dimensions of superstring and heterotic residues",
+  "description": "The level-n residues of a superstring amplitude (P_n) and of heterotic amplitudes of Cartan scalars (R_n and S_n) are explicit polynomials in the cosine of the scattering angle. A residue is positive in a real dimension D>3 if all its parity-allowed coefficients in the Gegenbauer polynomials with parameter (D-3)/2 are strictly positive. This Lean 4 package proves that for every sufficiently large n the lowest allowed spin fails first: the residue is positive exactly for 3<D<D_f(n), and at D_f(n) only the lowest allowed coefficient vanishes. As n→∞, D_f(n) = 2k(log n + γ) + 2 + 2(ζ(2)+ζ(3))/log n + O(1/log² n), with k=1 for P_n and k=2 for R_n and S_n. For each fixed real D>3 only finitely many allowed coefficients fail to be positive, and the last bad level is located as D→∞. The threshold for n is not computed. The theorems concern these residues, not full string amplitudes. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/sharp-critical-dimensions-of-string-residues",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "string theory",
+    "superstring",
+    "heterotic string",
+    "scattering amplitudes",
+    "partial-wave unitarity",
+    "critical dimension",
+    "Gegenbauer polynomials",
+    "asymptotic expansion",
+    "hep-th",
+    "math-ph",
+    "MSC 2020: 81T30",
+    "MSC 2020: 81U20",
+    "MSC 2020: 33C45",
+    "MSC 2020: 41A60",
+    "MSC 2020: 68V20"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25726894",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/sharp-critical-dimensions-of-string-residues",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2201.11575",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2502.20372",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2409.09561",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2212.00764",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2608.25183",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2110.01578",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.28617",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2506.05253",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.21148",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2212.03871",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2606.09980",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.12318",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2412.13368",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2408.03362",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2606.19283",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0370-2693(87)90302-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24980705",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2403.00906",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2103.12728",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2401.13031",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2406.04410",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1607.04253",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.39162",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25459527",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0550-3213(86)90146-X",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://dlmf.nist.gov",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

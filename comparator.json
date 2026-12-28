@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SharpCriticalDimensionsStringResidues.gegenbauer_generating_function",
+    "SharpCriticalDimensionsStringResidues.gegenbauer_expansion",
+    "SharpCriticalDimensionsStringResidues.residue_polynomials",
+    "SharpCriticalDimensionsStringResidues.lowest_allowed_index",
+    "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first",
+    "SharpCriticalDimensionsStringResidues.lowest_spin_decides",
+    "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+    "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms",
+    "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+    "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents",
+    "SharpCriticalDimensionsStringResidues.finitely_many_failures",
+    "SharpCriticalDimensionsStringResidues.superstring_last_level",
+    "SharpCriticalDimensionsStringResidues.small_levels",
+    "SharpCriticalDimensionsStringResidues.critical_dimension_three"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

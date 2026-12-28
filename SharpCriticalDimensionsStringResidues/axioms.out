@@ -1,0 +1,734 @@
+'SharpCriticalDimensionsStringResidues.gegenbauer_generating_function' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.residue_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowest_allowed_index' depends on axioms: [propext]
+'SharpCriticalDimensionsStringResidues.lowest_spin_fails_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowest_spin_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.critical_dimension_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.last_exceptional_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.finitely_many_failures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.superstring_last_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.small_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.critical_dimension_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.HighScale.exp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.HighScale.hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.HighScale.log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.HighScale.m_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.HighScale.one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.HighScale.pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Holds.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Holds.mulFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Holds.mulLin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Holds.mulSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Holds.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsLogDer.coeff_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsLogDer.even_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsLogDer.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsLogDer.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsLogDer.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsWeight.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsWeight.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsWeight.le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsWeight.one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.IsWeight.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.T_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.angular_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.coeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.cosh_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.cosh_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.curv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.curv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.curv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.eq_cosh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.eq_sinh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.expFun_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.expRate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.far_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.far_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.far_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.h_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.half_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.innerVar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.log_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.main_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.n_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.n_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.near_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.norm_exp_rest_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.norm_half_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.p_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.p_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.p_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.p_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.peak_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.prefactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.q_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.q_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.q_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.q_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.rate_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.re_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.s_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.s_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.sinh_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.sinh_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.slope_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.slope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.MidData.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.criticalDimension_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.criticalDimension_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.critical_dimension_expansion_nonvacuous' does not depend on any axioms
+'SharpCriticalDimensionsStringResidues.Sanity.finitely_many_failures_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauerCoeff_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauerCoeff_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauerSum_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauerSum_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauer_expansion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauer_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauer_generating_function_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.gegenbauer_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.isAllowed_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.isAllowed_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.isPositiveIn_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.isPositiveIn_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.last_exceptional_level_nonvacuous' does not depend on any axioms
+'SharpCriticalDimensionsStringResidues.Sanity.lowestIndex_fails' depends on axioms: [propext]
+'SharpCriticalDimensionsStringResidues.Sanity.lowestIndex_holds' does not depend on any axioms
+'SharpCriticalDimensionsStringResidues.Sanity.lowest_allowed_index_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.polyP_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.polyP_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.polyR_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.polyR_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.polyS_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.polyS_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.positivityLevel_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.positivityLevel_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.rate_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.rate_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.residuePoly_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.residuePoly_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.small_levels_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.spinCoeff_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.spinCoeff_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.tVar_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.tVar_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.uVar_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.Sanity.uVar_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.X_mul_monicHarmonic_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.X_mul_monicHarmonic_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_chebT_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_chebT_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_div_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_gegenbauer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_grid_sum_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_harmonic_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_integral_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_normGeg_deriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_normGeg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_poly_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_powerSum_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_prodP_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_prodP_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_recWeight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_recWeight_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_shape_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_slowTotal_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_sub_le_of_deriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.abs_tail_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.addList_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.betaRatio_step₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.betaRatio_step₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.betaRatio_step₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.betaRatio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.bracket_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.bracket_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.bracket_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.chebAnti_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.chebAnti_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.chebT_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.chebT_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.chebT_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.cheb_sum_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkP9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkR9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.checkS9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.coeff_eq_zero_of_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.collect_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.compare_near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.connCoeff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.connCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.connCoeff_step_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.connCoeff_step_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.connCoeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.connId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.connId_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuousOn_lowFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuousOn_monicCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuousOn_monicCoeff_X_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuousOn_slopeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_ell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_expFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_polarIntegrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_prodFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_slowFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.continuous_weight'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.criticalDimension_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.criticalDimension_sub_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.critical_dimension_harmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.curvSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.cutWeight_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.cutWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.cutWeight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.cutWeight_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.derivative_gegenbauer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.div_pow_le_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.ell_add_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.ell_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.ell_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.eq_gegenbauerSum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.eval_eq_of_mul_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.evenRising_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.evenRising_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.evenRising_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.evenRising_succ'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.evenRising_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.eventually_highScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.eventually_isPositiveIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.eventually_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.eventually_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.eventually_sq_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exists_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exists_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exists_saddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.expProd_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.expProd_pow_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exp_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exp_le_of_deriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exp_neg_le_inv_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exp_sub_one_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.exp_tail_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.facRatio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.facRatio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.facRatio_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.facRatio_succ'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.facRatio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.factorial_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.familyList_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.far_number_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.far_number_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.frontConst_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gammaMass_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gammaMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gamma_add_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gamma_peak_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauerBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauerCoeff_eq_repr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauerOne_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauerOne_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauerSequence_isUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauerSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_deriv_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_eq_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_eval_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_eval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_natDegree_le_and_coeff_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_norm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gegenbauer_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.genPoly_logDer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gridDeg_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gridPoint_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gridPoint_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gridProd_aeval_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gridProd_eq_linProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gridProd_eval_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.gridProd_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.grid_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.hatFactor_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.hatProd_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.hatProd_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.hatProd_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.hatProd_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.high_spin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.holds_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integrableOn_pow_gammaWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_angle_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_beta_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_compare_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_ell_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_eq_spinCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_exp_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_inv_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_peak_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_pow_gammaWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_pow_mul_one_sub_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.integral_sum_gammaWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.isAllowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isLogDer_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isLogDer_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isLogDer_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isPositiveIn_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isPositiveIn_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isPositiveIn_three_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.isWeight_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isWeight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.isWeight_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.kerPoly_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.kerPoly_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.kerPoly_rec_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.kernelW_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.kernelW_rec_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.large_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.level_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.level_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.linearMap_ext_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.list_prod_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.list_sum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.logLevel_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.log_expProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.log_le_harmonicSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowFactor_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.low_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowestIndex_eq' depends on axioms: [propext, Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowestIndex_le_one' depends on axioms: [propext, Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowest_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowest_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.lowest_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.main_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.main_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.moment_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_C_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_X_mul_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_X_mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_X_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_X_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_gridProd_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_grid_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_linProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_monicHarmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_monicHarmonic_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_monicHarmonic_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_pos_of_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicCoeff_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicHarmonic_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicResidue_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicResidue_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicResidue_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicResidue_lowest_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicResidue_pos_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monicSequence_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monomialCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.monomialCoeff_step_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monomialCoeff_step_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.monomialCoeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.mulLin_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.ne_zero_of_natDegree_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.near_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.nonneg_of_deriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_bounds_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_deriv_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_eval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.normGeg_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_ell_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_factor_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_mul_sub_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_polarIntegrand_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_polar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_polar_sub_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_pow_sub_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_wprod_le_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_wprod_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.norm_wprod_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.one_add_le_exp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.one_sub_cos_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.one_sub_sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.poisson_diagonal_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.poisson_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polarIntegrand_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polarIntegrand_add_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_eq_two_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_pow_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polar_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyA_eval_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_eq_polyA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_eval_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_eval_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_mul_polyA_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_sq_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_three_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyP_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_eq_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_eval_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_eval_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyR_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyS_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyS_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyS_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.polyS_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.poly_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.positiveFrom_spec' depends on axioms: [propext, Quot.sound]
+'SharpCriticalDimensionsStringResidues.positivityLevel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.positivityLevel_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.pow_div_exp_le_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.pow_mul_gammaWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.powerSum_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.powerSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodFun_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodFun_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodP_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodP_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodP_tail_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodP_tail_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodQ_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prodQ_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_Icc_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_abs_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_eq_expProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_linear_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_norm_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_range'_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_shift_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.prod_shift_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.quarticRatio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.quartic_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.quotT_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.quotT_eval_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.quotT_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.quotU_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.quotU_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.rateN_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.rate_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.rate_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.re_polar_exp_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.recCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.recCoeff_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.recCoeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.recQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.recWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.renewal_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.renewal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.residuePoly_eval_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.residuePoly_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.residue_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.rpow_eq_exp_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.rpow_neg_le_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.shape_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.shape_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.shape_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.slopeSum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.slopeSum_lower_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.slopeSum_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.slopeSum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.slope_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.slowFactor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.small_level_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_C_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_eq_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_gegenbauer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_nonneg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_polyP_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_polyP_three_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_polyP_three_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpCriticalDimensionsStringResidues.spinCoeff_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.sq_le_one_of_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.sum_index_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.sum_inv_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.sum_inv_quad_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.sum_shift_ge_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.sum_shift_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.summable_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tVar_add_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tVar_add_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tVar_add_one_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tVar_add_one_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tVar_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tail_le_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tail_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tendsto_exp_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tendsto_logLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tendsto_logN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.tendsto_log_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.uVar_add_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.uVar_add_one_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.uVar_add_one_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.uVar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.uVar_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.waveScale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.waveScale_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.window_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.wprodR_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.wprodR_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpCriticalDimensionsStringResidues.zeta_re_sub_powerSum' depends on axioms: [propext, Classical.choice, Quot.sound]

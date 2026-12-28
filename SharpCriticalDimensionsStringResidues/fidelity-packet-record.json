@@ -1,0 +1,246 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "3e2d867c47f703386c6465b1c7473a4c2a81f6e506cf23e1563c9e8cde52140b",
+    "lake-manifest.json": "86199bcb4757bc7e30e10015a8822b293e95ba9aaa3d839f3abdf2b199e0237b",
+    "lakefile.toml": "552ea27c4bbb7a14d8c4c1c1c93f5f11cd66c3bd2485cda98adfd02bdb115e5f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "dce4aca7ee2037f1ad19a753898e6de8331dd572c063e3245a529fba0f31f85c",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.IsAllowed",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.IsAllowed",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.criticalDimension",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.finitely_many_failures",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.gegenbauerCoeff",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.lowestIndex",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.lowestIndex",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.lowest_spin_decides",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.polyP",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.polyR",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Polynomial",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.positivityLevel",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.spinCoeff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.tVar",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpCriticalDimensionsStringResidues.uVar",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "SharpCriticalDimensionsStringResidues.critical_dimension_expansion": "∃ (f : SharpCriticalDimensionsStringResidues.Family), True",
+      "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms": "True",
+      "SharpCriticalDimensionsStringResidues.critical_dimension_three": "True",
+      "SharpCriticalDimensionsStringResidues.finitely_many_failures": "∃ (f : SharpCriticalDimensionsStringResidues.Family) (D : ℝ) (_ : 3 < D), True",
+      "SharpCriticalDimensionsStringResidues.gegenbauer_expansion": "∃ (lam : ℝ) (_ : 0 < lam) (f : Polynomial ℝ), True",
+      "SharpCriticalDimensionsStringResidues.gegenbauer_generating_function": "∃ (lam : ℝ) (_ : 0 < lam) (x : ℝ) (_ : |x| ≤ 1) (z : ℝ) (_ : |z| < 1), True",
+      "SharpCriticalDimensionsStringResidues.last_exceptional_level": "∃ (f : SharpCriticalDimensionsStringResidues.Family), True",
+      "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents": "True",
+      "SharpCriticalDimensionsStringResidues.lowest_allowed_index": "∃ (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ) (_ : 1 ≤ n), True",
+      "SharpCriticalDimensionsStringResidues.lowest_spin_decides": "True",
+      "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first": "True",
+      "SharpCriticalDimensionsStringResidues.residue_polynomials": "True",
+      "SharpCriticalDimensionsStringResidues.small_levels": "∃ (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ) (_ : 3 ≤ n) (_ : n ≤ 20 ∨ f = SharpCriticalDimensionsStringResidues.Family.P ∧ n ≤ 40), True",
+      "SharpCriticalDimensionsStringResidues.superstring_last_level": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SharpCriticalDimensionsStringResidues.critical_dimension_expansion": "7a2310445ebd90facc043704f4d030e16f926372a86de7844c1514070b447d43",
+      "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms": "9140af72a5b8783c07cb4e417080a5057cd497f225febc473380e54c22db5f4c",
+      "SharpCriticalDimensionsStringResidues.critical_dimension_three": "5efc6a74ea38876afb0cb303df72ed362b2bc9338bae2bd6cff1a467a830de38",
+      "SharpCriticalDimensionsStringResidues.finitely_many_failures": "d0ed3e3e2eef2e8916afffc540fec64a008210ba79da522977e02f1f0060fc8e",
+      "SharpCriticalDimensionsStringResidues.gegenbauer_expansion": "30389e168d2896ab18adefe0d9f928ce2a22d20bec9b8c8f2c6136f3486be415",
+      "SharpCriticalDimensionsStringResidues.gegenbauer_generating_function": "0b6b3534464eaf972ec4757fe3b5fbc3eab0c82afeb67116cb015966117e4e93",
+      "SharpCriticalDimensionsStringResidues.last_exceptional_level": "e999d35da4b6c767e3f0c853fea5d7fe22bab07bb49db68e6f53e54d8dadff63",
+      "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents": "55509525633c9d73749c8ade75de3f53980b7f8b10dbaf1513aebc3067f44900",
+      "SharpCriticalDimensionsStringResidues.lowest_allowed_index": "75f129dfec1e06c5f6f8e9c797928e75caaa579bfc0f8aa7c3d6e31b5bca446c",
+      "SharpCriticalDimensionsStringResidues.lowest_spin_decides": "ec1b6450b8ad578ac5993ca14a600463747dedd86d08a46254ee5b151bd756be",
+      "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first": "2fa5a40185502d91bcad1a7f142df5d10245f3bbe9961290046f92dfdda1b895",
+      "SharpCriticalDimensionsStringResidues.residue_polynomials": "c4d31e68df49c0aad832927ebeb5f14f96c954bc0fe6c3067433685a5c980b6a",
+      "SharpCriticalDimensionsStringResidues.small_levels": "3dde2cc5348b1eb086db2afc790c2e07980d2ff7f713d25e9f756c3c9a5232c9",
+      "SharpCriticalDimensionsStringResidues.superstring_last_level": "4639c7234e5e71cbdde35fa3244f3ef6df19ccfe1dd0becadbf9b0a79ce90936"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SharpCriticalDimensionsStringResidues"
+}

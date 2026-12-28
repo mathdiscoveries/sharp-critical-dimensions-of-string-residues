@@ -1,0 +1,903 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "6860c971899d2329914c081c27508f8464bbd7ddc0a99555a55b5e5164b49fbe",
+      "source_lines": 10,
+      "reader_sha256": "2daa2b7b0e02336c5891630e8a6c45a9bea4dc9ff959b1c23870c542e433b07e",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "727211ee6d65d68c319dddcfb457e6afbc6e707f0a01a06fc49ab58d66bf1c5c",
+      "source_lines": 100,
+      "reader_sha256": "73c903afce15a33070d821e8b736222b1f607423f8d8532289d343cf84639455",
+      "reader_lines": 102,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/Consequences.lean",
+      "source_sha256": "bf4088740665294d3cb776ccffc92e9875f4ca41fe87705bc4db27ff8d2cb86e",
+      "source_lines": 491,
+      "reader_sha256": "bf4088740665294d3cb776ccffc92e9875f4ca41fe87705bc4db27ff8d2cb86e",
+      "reader_lines": 491,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "4091d04af8a2bde01e1ef9cd04d962fe65f9f34c0134fc12a14bba0e5311469e",
+      "dossier_code_sha256": "682268bede7fc8e5080a833932e80010c61a06fa3def845ad9ea1aee42a35098",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/Defs.lean",
+      "source_sha256": "93ad1bff59589c0beb44b29337b5bbe2109384fbf86560358caf25760e1664c5",
+      "source_lines": 134,
+      "reader_sha256": "93ad1bff59589c0beb44b29337b5bbe2109384fbf86560358caf25760e1664c5",
+      "reader_lines": 134,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "46d5db04b2ab6b4ace722703e8e509fef9da3092f7c9f494392138e0c8cb9427",
+      "dossier_code_sha256": "8c55332681bce72dc2f5392eade5823d8da96210cceae79089e4dc81ce4dce83",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/ExponentialSpin.lean",
+      "source_sha256": "631c32414554b5f9039262ddfa8df538cd08627e25c3192bb6284816a56adf7a",
+      "source_lines": 302,
+      "reader_sha256": "631c32414554b5f9039262ddfa8df538cd08627e25c3192bb6284816a56adf7a",
+      "reader_lines": 302,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "92357a362a5d07eb6a3b3f80f50e6e3e84b0d1d860133847f9712fd8e4c120c0",
+      "dossier_code_sha256": "8dbbddfcd8d51a42126e686249431eb3618ac76fa9a2cab08d927b4d07f995b0",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/LargeSpins.lean",
+      "source_sha256": "faecc0aafa0a6b94fefeabbfdedeeb9d8aefc21a09e46b989b462b2774e1f5af",
+      "source_lines": 248,
+      "reader_sha256": "faecc0aafa0a6b94fefeabbfdedeeb9d8aefc21a09e46b989b462b2774e1f5af",
+      "reader_lines": 248,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "76768c39c19e7ec9182f69c4bfe552d84c0b5842a7e24cc6c8694218e1147caf",
+      "dossier_code_sha256": "cacec6e3d270fedae16dabd9f5e875391982ce6bd9ee7ae38a258195aa832e8c",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/LogDerivative.lean",
+      "source_sha256": "324713f098d4bc2f1d078c1118394b89d7c8f6a93d5d0d49ea01ca6f0a4d1340",
+      "source_lines": 202,
+      "reader_sha256": "324713f098d4bc2f1d078c1118394b89d7c8f6a93d5d0d49ea01ca6f0a4d1340",
+      "reader_lines": 202,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "078e9ca82f7b842bf952087ee1f6ddada150c21899a2ee1059752b0e31606c30",
+      "dossier_code_sha256": "246242bf6143d208b52d44f581d571b60b3723128f314b807f3b805d85096e45",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/LowSpins.lean",
+      "source_sha256": "84e252012cae94a917e68150a3225d9cd96d01f8afc3efc6c4d45bd2e225dc7a",
+      "source_lines": 443,
+      "reader_sha256": "84e252012cae94a917e68150a3225d9cd96d01f8afc3efc6c4d45bd2e225dc7a",
+      "reader_lines": 443,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "23e38b860e8df6885d4bf974b8ec46951389938c4d52b020f596c975565d40f2",
+      "dossier_code_sha256": "95251e459777fcecb064fbabd7f82390f5c83578bee1087d8ac2fd76bed85ef0",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          342,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/LowestCoefficient.lean",
+      "source_sha256": "dbff8aa57f4f5c6753e4823e1ccc0e4f8ffceb3d1be0b10e5a12d6cc4c09925b",
+      "source_lines": 396,
+      "reader_sha256": "dbff8aa57f4f5c6753e4823e1ccc0e4f8ffceb3d1be0b10e5a12d6cc4c09925b",
+      "reader_lines": 396,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "af851d09e0398d7a8470184ceb63b0daabcafd969c862601af240919b545094d",
+      "dossier_code_sha256": "ddcf44f6a9a460664cc8e8d355142b2cf00974ed66be4044c1e568b50b2d8592",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/MiddleSpins.lean",
+      "source_sha256": "e53fafeae49dc730ed1a2f18934a1a5bdbdca19b7d4e947d438d11200b1c2329",
+      "source_lines": 428,
+      "reader_sha256": "e53fafeae49dc730ed1a2f18934a1a5bdbdca19b7d4e947d438d11200b1c2329",
+      "reader_lines": 428,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a945875f8c8c952b7d583216faafecb68dc1de9656a4c1c10f8b85f2ad7b7806",
+      "dossier_code_sha256": "ef96d5ce1ceb246f442ff393e2fa2bee1209af723a61921b75744798f98dc976",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/NearOne.lean",
+      "source_sha256": "7c608da629ab0353d15dfbd43ce840efdece7a91ed7e30bf2dd2aee46cdeb67d",
+      "source_lines": 269,
+      "reader_sha256": "7c608da629ab0353d15dfbd43ce840efdece7a91ed7e30bf2dd2aee46cdeb67d",
+      "reader_lines": 269,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b42b57ca6a01df9155e95328b41c8578388515ff75775617889e816f95306bae",
+      "dossier_code_sha256": "659dba299a32cab933e1448da4c075e4354a275fc26cd1bc74c53533b7ec9945",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          180,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/ProductExpansion.lean",
+      "source_sha256": "0777701ea0f9bcdf07ca781ad66925cf9a0284168723ba0b19036ea9f922d6d5",
+      "source_lines": 224,
+      "reader_sha256": "0777701ea0f9bcdf07ca781ad66925cf9a0284168723ba0b19036ea9f922d6d5",
+      "reader_lines": 224,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "fa250dd0a25d24b1f405bf1c3ae78656e347b24ee7fb4c9d36125e799f56028e",
+      "dossier_code_sha256": "1a1283a417d52f753df4f015a2225abebed5abad45ab652b49a6dc2658a2a979",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/SmallRoutine.lean",
+      "source_sha256": "f928a58756caa73d0c87837f32504bb781cb00162669b309112295bd597f65f3",
+      "source_lines": 271,
+      "reader_sha256": "f928a58756caa73d0c87837f32504bb781cb00162669b309112295bd597f65f3",
+      "reader_lines": 271,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5cc442d94ed520a684804ca453c29caef9c149e143f8be5dbc6706a1017278ac",
+      "dossier_code_sha256": "3ea35a18920096156f2eedcb5b5ee2a9ee9ea4f8ea7f03a04271de9af57ccfe7",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/Tail.lean",
+      "source_sha256": "2aaa29f30f914063316caa13465fe4f3eeffb202fe1cf6e633b452050a791618",
+      "source_lines": 392,
+      "reader_sha256": "2aaa29f30f914063316caa13465fe4f3eeffb202fe1cf6e633b452050a791618",
+      "reader_lines": 392,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "d7f89fc3eecbc4b568dc6ec79741c6e6dec96c837431cfafaa602db7bace6289",
+      "dossier_code_sha256": "85bd85c71dbe72b9c8b448d8a1d360f53ef0d36cd6d59eec912774bc424e1cbd",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/Verify.lean",
+      "source_sha256": "c82c1fa9421b22ab203823eebe034e03ad81362b0c7d0174617c6d5b70135b7c",
+      "source_lines": 598,
+      "reader_sha256": "c82c1fa9421b22ab203823eebe034e03ad81362b0c7d0174617c6d5b70135b7c",
+      "reader_lines": 598,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f04d4fa50d5fdfd3bb1639e37313a2ef94334fd9f7ee87a290057d5ee42ca1f8",
+      "dossier_code_sha256": "e40a64b73feaadfe2799ed914ae0d039e4e5323f5872bfc5523770102fdbc916",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/WeightedProduct.lean",
+      "source_sha256": "b51737e4927593058ad36716e1207b0277834116256840ca1da5718defebfee6",
+      "source_lines": 291,
+      "reader_sha256": "b51737e4927593058ad36716e1207b0277834116256840ca1da5718defebfee6",
+      "reader_lines": 291,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ec22ec00f28bd8665d3a5bab89623f9cb8e69575529e24ef289e24e3a7033f10",
+      "dossier_code_sha256": "a82eb3c4ce6717ff6ff2c364a9486fc85542150e95ce89b3f98dd4df8989731e",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/fidelity-packet-record.json",
+      "source_sha256": "6f1d6f2852c8d5260e94524ca9caaa0381aef9cdb8549642d4cd2742bc41d6af",
+      "source_lines": 251,
+      "reader_sha256": "2068472c4a73d98991064c694a9622b7484f2a7ea5a196d8e4ccb4fae9d97e3b",
+      "reader_lines": 246,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/fidelity.json",
+      "source_sha256": "9c434e02ed827f0b063fe85ff0b043a235fc465fc08bbc44d41523fd7c968241",
+      "source_lines": 557,
+      "reader_sha256": "e4efdbcfd3ae35258caf326d6cf0c9c12f8e9a67729308ce7e40d2b91b2c85ae",
+      "reader_lines": 539,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "SharpCriticalDimensionsStringResidues/receipt.json",
+      "source_sha256": "b64f8e44106264a613afd9de4af723a0cadb212d6074bd924ffb4e6f55e46ca9",
+      "source_lines": 5009,
+      "reader_sha256": "83000836e3f7b85a33108b775c193e08b77c3fb141ffbf76fbcac66f8988ec53",
+      "reader_lines": 4577,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "0fc9b1f4aafa48dc5660026a13afd1deb56310afa885a0916ea238b01968b1f7",
+      "source_lines": 376,
+      "reader_sha256": "323f709d513bc0d4bac8adf2655a20560468a62c48ec479e6e569168d762c615",
+      "reader_lines": 376,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "00ec2d6f2047436fc22001693016395eaaf1a32ad52b4079a4219a9da77dca79",
+      "source_lines": 121,
+      "reader_sha256": "6c820a871000a08f499063e9851a002079d722df53bbae69202ba5d6eddc1182",
+      "reader_lines": 123,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "9b7f37a1c6836aea929283f131a58f94e7deea984d509708dfafb48fff778951",
+      "source_lines": 398,
+      "reader_sha256": "355458943a5cc0fe39bcad8cb74695cad17f1655211bba763054e1f3e3d1422c",
+      "reader_lines": 400,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

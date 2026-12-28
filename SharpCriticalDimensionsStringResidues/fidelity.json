@@ -1,0 +1,539 @@
+{
+  "schema_version": 2,
+  "discipline": "physics",
+  "sources_sha256": "a01416f539b23b9c08874104bdf8f5dc133e53b3b5ae62d7276116b9618f4800",
+  "scope": {
+    "axiom_reports": 580,
+    "specification_definitions": 17,
+    "compared_theorems": 14,
+    "supporting": 566,
+    "note": "SharpCriticalDimensionsStringResidues/Verify.lean runs #print axioms on 580 declarations: the 14 compared theorems and 566 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. The list in Verify.lean determines the coverage."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "informal_statement": "The Gegenbauer polynomials C_J^(lambda) are defined by (1-2xz+z^2)^(-lambda) = sum_{J>=0} C_J^(lambda)(x) z^J.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.gegenbauer_generating_function",
+      "lean_statement_sha256": "0b6b3534464eaf972ec4757fe3b5fbc3eab0c82afeb67116cb015966117e4e93",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "HasSum gives the displayed generating function for every real λ > 0, |x| ≤ 1 and |z| < 1, exactly the convergent interpretation specified with the quote. The recurrence starts at 1 and 2λX. The identity on the cosine interval determines each polynomial by power series uniqueness and polynomial identity.",
+      "nonvacuous_witness": "SharpCriticalDimensionsStringResidues.Sanity.gegenbauer_generating_function_nonvacuous"
+    },
+    {
+      "id": "C2",
+      "informal_statement": "Every polynomial f has a unique expansion f = sum_J b_J(f;D) C_J^(lambda).",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.gegenbauer_expansion",
+      "lean_statement_sha256": "30389e168d2896ab18adefe0d9f928ce2a22d20bec9b8c8f2c6136f3486be415",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "For each real λ > 0 and every f in ℝ[X], Lean proves existence and uniqueness among all finitely supported coefficient families and reconstruction with gegenbauerCoeff. The parameter (D−3)/2 covers precisely this range as D varies over reals above 3.",
+      "nonvacuous_witness": "SharpCriticalDimensionsStringResidues.Sanity.gegenbauer_expansion_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "informal_statement": "After the apparent poles cancel this is an even polynomial of degree 2n (R_1 = (x^2+15)/8, R_2 = (x^4+11x^2)/3).",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "lean_statement_sha256": "c4d31e68df49c0aad832927ebeb5f14f96c954bc0fe6c3067433685a5c980b6a",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "For each n ≥ 1 both polynomial divisibilities hold and evaluation agrees with the rational expression wherever both denominators are nonzero. The evenness and degree statements hold for the polynomials after cancellation. Lean gives both displayed R examples, P₁, the parity and degree of P and the evenness and degree of S."
+    },
+    {
+      "id": "C4",
+      "informal_statement": "For each of the three families and every n ≥ 1, lowestIndex is the least allowed index: 0 for P_n with n odd, 1 for P_n with n even, and 0 for R_n and S_n.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.lowest_allowed_index",
+      "lean_statement_sha256": "75f129dfec1e06c5f6f8e9c797928e75caaa579bfc0f8aa7c3d6e31b5bca446c",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "IsLeast supplies membership and the lower bound against every allowed J for each family at n ≥ 1. The P value is (n−1) modulo 2, giving 0 for odd n and 1 for even n. Both other branches give 0.",
+      "nonvacuous_witness": "SharpCriticalDimensionsStringResidues.Sanity.lowest_allowed_index_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "informal_statement": "We prove that at large n the lowest spin always fails first, at D = 2 log n + 2 + 2γ + o(1), and at 4 log n + 2 + 4γ + o(1) for heterotic Cartan scalars; γ is Euler's constant.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first",
+      "lean_statement_sha256": "2fa5a40185502d91bcad1a7f142df5d10245f3bbe9961290046f92dfdda1b895",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The witness Dc is the real projection of criticalDimension. Eventually for each family, Dc exceeds 3 and simultaneous strict positivity for real D > 3 is equivalent to D < Dc. At equality exactly the lowest allowed coefficient vanishes among allowed spins. The error from 2k(log n + γ) + 2 tends to zero with k = 1, 2, 2 respectively."
+    },
+    {
+      "id": "C6",
+      "informal_statement": "Let n >= n_0. Then 3 < D_f(n) < infinity, and the set of D > 3 in which f_n is positive is exactly the open interval (3, D_f(n)). At D = D_f(n) the lowest allowed coefficient b_{e(f_n)} is zero and every other allowed coefficient is strictly positive. Moreover D_f(n) is the only zero of D -> b_{e(f_n)}(f_n;D) in the interval 3 < D <= 2k log n + 6, and this coefficient is negative for D_f(n) < D <= 2k log n + 6.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.lowest_spin_decides",
+      "lean_statement_sha256": "ec1b6450b8ad578ac5993ca14a600463747dedd86d08a46254ee5b151bd756be",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "A single natural threshold precedes the family and level quantifiers. The supremum equals a finite real d with 3 < d ≤ 2k log n + 6. The interval equivalence covers all real D > 3. At d all other allowed spins are strictly positive. The lowest spin vanishes there alone in the specified window and is strictly negative above d through the inclusive upper endpoint."
+    },
+    {
+      "id": "C7",
+      "informal_statement": "D_f(n) = 2k (log n + gamma) + 2 + 2(zeta(2)+zeta(3))/log n + O(1/(log n)^2).",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+      "lean_statement_sha256": "7a2310445ebd90facc043704f4d030e16f926372a86de7844c1514070b447d43",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The natural atTop estimate subtracts 2k(log n + γ) + 2 and the full 2(ζ(2)+ζ(3))/log n correction, leaving O(1/(log n)²). C6 guarantees eventual finiteness before toReal. The positive integer zeta series give the real values represented by the real parts.",
+      "nonvacuous_witness": "SharpCriticalDimensionsStringResidues.Sanity.critical_dimension_expansion_nonvacuous"
+    },
+    {
+      "id": "C8",
+      "informal_statement": "So D_P(n) = 2 log n + 2 + 2 gamma + o(1), while D_R(n) and D_S(n) are both 4 log n + 2 + 4 gamma + o(1).",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms",
+      "lean_statement_sha256": "9140af72a5b8783c07cb4e417080a5057cd497f225febc473380e54c22db5f4c",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The three separate limits of additive errors are zero, with log slopes 2, 4, 4 and offsets 2+2γ, 2+4γ, 2+4γ. C6 identifies the eventual real projections with the critical dimensions."
+    },
+    {
+      "id": "C9",
+      "informal_statement": "N_f(D) is finite for every real D > 3, and as D -> infinity log N_f(D) = (D-2)/(2k) - gamma - 2(zeta(2)+zeta(3))/D + O(1/D^2).",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+      "lean_statement_sha256": "e999d35da4b6c767e3f0c853fea5d7fe22bab07bb49db68e6f53e54d8dadff63",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "For each family the first conjunct excludes infinity at every real D > 3. The second bounds the error in log of the first positive tail level after (D−2)/(2k) − γ − 2(ζ(2)+ζ(3))/D by O(1/D²) at real infinity. The index inside the logarithm is N itself.",
+      "nonvacuous_witness": "SharpCriticalDimensionsStringResidues.Sanity.last_exceptional_level_nonvacuous"
+    },
+    {
+      "id": "C10",
+      "informal_statement": "In particular N_P(D) ~ e^{-1-gamma} e^{D/2}, and N_R(D) ~ N_S(D) ~ e^{-1/2-gamma} e^{D/4}, where ~ means that the ratio tends to 1.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents",
+      "lean_statement_sha256": "55509525633c9d73749c8ade75de3f53980b7f8b10dbaf1513aebc3067f44900",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Each ratio to the displayed positive exponential product tends to one at real infinity. R and S have the same denominator, so dividing their two limits gives N_R/N_S → 1 as well. C9 and the lower bound of one make this quotient meaningful eventually."
+    },
+    {
+      "id": "C11",
+      "informal_statement": "For every real D > 3 only finitely many pairs (n,J), J allowed, satisfy b_J(P_n;D) <= 0, or b_J(R_n;D) <= 0, or b_J(S_n;D) <= 0. For each family all such pairs have n < N_f(D), and by (c) the bound N_f(D) is optimal.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.finitely_many_failures",
+      "lean_statement_sha256": "d0ed3e3e2eef2e8916afffc540fec64a008210ba79da522977e02f1f0060fc8e",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Lean gives finiteness for each family at every real D > 3, hence also for the finite union. Failures include equality to zero and require n ≥ 1 and allowed J. They all satisfy n < N for the actual tail level, and when N > 1 there is a failure at N−1. When N = 1 there are none.",
+      "nonvacuous_witness": "SharpCriticalDimensionsStringResidues.Sanity.finitely_many_failures_nonvacuous"
+    },
+    {
+      "id": "C12",
+      "informal_statement": "For all sufficiently large real D, N_P(D) − 1 is the last level n ≥ 1 at which P_n has an allowed coefficient that is not positive. As D → ∞ its ratio to e^((D−2)/2 − γ) tends to 1. For some constant c > 0 it is at least e^(cD) e^(γ(D−2)/2) for all sufficiently large D.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+      "lean_statement_sha256": "4639c7234e5e71cbdde35fa3244f3ef6df19ccfe1dd0becadbf9b0a79ce90936",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Eventually IsGreatest identifies N_P(D)−1 as an attained last failing level. Its ratio to exp((D−2)/2−γ) tends to one. Relative to exp(γ(D−2)/2) the eventual lower factor is exp(cD) for a fixed c > 0, with c = (1−γ)/4 in the proof."
+    },
+    {
+      "id": "C13",
+      "informal_statement": "An exact computation finds, for P_n with 3 <= n <= 40 and for R_n and S_n with 3 <= n <= 20, that at the first zero of the lowest allowed coefficient all other allowed coefficients are positive",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.small_levels",
+      "lean_statement_sha256": "3dde2cc5348b1eb086db2afc790c2e07980d2ff7f713d25e9f756c3c9a5232c9",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The disjunction with n ≥ 3 gives exactly the inclusive ranges 3 through 40 for P and 3 through 20 for R and S. The rational checks and small_level_of_check give a real critical dimension above 3, strict positivity of the lowest spin below it, zero there and strict positivity there for all other allowed spins.",
+      "nonvacuous_witness": "SharpCriticalDimensionsStringResidues.Sanity.small_levels_nonvacuous"
+    },
+    {
+      "id": "C14",
+      "informal_statement": "The critical dimension of P_3 is 10.",
+      "lean_theorem": "SharpCriticalDimensionsStringResidues.critical_dimension_three",
+      "lean_statement_sha256": "5efc6a74ea38876afb0cb303df72ed362b2bc9338bae2bd6cff1a467a830de38",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The extended real supremum for P at level 3 equals 10 exactly. For D > 3 the spin zero coefficient is 9/(4(D−1)) − 1/4 and the spin two coefficient is positive, giving the endpoint in the stated normalization."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.gegenbauer",
+      "discipline": "physics",
+      "canonical_reference": "T. H. Koornwinder, R. Wong, R. Koekoek and R. F. Swarttouw, Orthogonal Polynomials, NIST Digital Library of Mathematical Functions, §18.12.4, Gegenbauer generating function. See Definitions, the identity defining C_J^(λ).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The sequence of real polynomials starts at 1 and 2λX. For natural j the next term is [2(j+1+λ)X C_{j+1} − (j+2λ) C_j]/(j+2). The parameter λ is any real number."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.gegenbauerCoeff",
+      "discipline": "physics",
+      "canonical_reference": "T. H. Koornwinder, R. Wong, R. Koekoek and R. F. Swarttouw, Orthogonal Polynomials, NIST Digital Library of Mathematical Functions, §§18.7(i) and 18.18(i) on Jacobi polynomials and their expansions. See Definitions, the coefficients b_J in the unique Gegenbauer expansion.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Classical.epsilon selects a finitely supported real family b satisfying f = gegenbauerSum λ b if one exists. With no solution the selection is unspecified. The definition imposes no condition on λ."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.gegenbauerSum",
+      "discipline": "physics",
+      "canonical_reference": "T. H. Koornwinder, R. Wong, R. Koekoek and R. F. Swarttouw, Orthogonal Polynomials, NIST Digital Library of Mathematical Functions, §§18.7(i) and 18.18(i) on Jacobi polynomials and their expansions. See Definitions, the sum of b_J C_J^(λ) representing f.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For a real λ and a finitely supported family b on the naturals, the sum over its support multiplies each Gegenbauer polynomial by the corresponding constant polynomial b_J."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.polyS",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the formula for S_n. The underlying R family is related to the reduced amplitude of Mathieu Boisvert, Waltraut Knop and Leonardo Rastelli, Where is tree-level heterotic string theory?, arXiv:2606.09980.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For any natural level n, this is the polynomial product (X² + 3) polyR(n)."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.polyR",
+      "discipline": "physics",
+      "canonical_reference": "Mathieu Boisvert, Waltraut Knop and Leonardo Rastelli, Where is tree-level heterotic string theory?, arXiv:2606.09980, heterotic reduced amplitude. Defined by this work in Definitions, the normalization and cancellation formula for R_n.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The entire sum is negated. Its terms are tuP²/(n+1), the polynomial quotient of nuP² by t+1 and the polynomial quotient of ntP² by u+1. There is no level guard or divisibility premise."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.polyP",
+      "discipline": "physics",
+      "canonical_reference": "Nima Arkani-Hamed, Lorenz Eberhardt, Yu-tin Huang and Sebastian Mizera, On Unitarity of Tree-Level String Amplitudes, arXiv:2201.11575, §4.3.1, superstring residue. See Definitions, the product normalization of P_n.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The polynomial factors are tVar(n) + j for natural j from 1 through n−1 inclusive. The upper endpoint uses truncated natural subtraction, so levels 0 and 1 both give the empty product 1."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.tVar",
+      "discipline": "physics",
+      "canonical_reference": "Nima Arkani-Hamed, Lorenz Eberhardt, Yu-tin Huang and Sebastian Mizera, On Unitarity of Tree-Level String Amplitudes, arXiv:2201.11575, massless scattering kinematics. See Definitions, the level substitution for t.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The natural level n is cast to a real number and halved. The corresponding constant polynomial multiplies X−1."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.uVar",
+      "discipline": "physics",
+      "canonical_reference": "Nima Arkani-Hamed, Lorenz Eberhardt, Yu-tin Huang and Sebastian Mizera, On Unitarity of Tree-Level String Amplitudes, arXiv:2201.11575, crossed massless scattering variable. See Definitions, the level substitution for u.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The polynomial is the negative of the product of the constant n/2 with X+1, for any natural n."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.lowestIndex",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the rule for e(f_n).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For P the value is the remainder of the truncated natural difference n−1 modulo 2, including 0 at n = 0. For R and S it is identically 0."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.Family",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the three families P, R and S, also enumerated in the opening line of the theorem.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The inductive type has three constructors P, R and S, each without arguments."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.IsAllowed",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the allowed indices for P_n, R_n and S_n.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For P the natural spin J must be at most the truncated natural difference n−1 and have its parity. For R and S the spin must be even and at most 2n and 2n+2 respectively."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.rate",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the values of k(f).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real-valued function maps P to 1 and each of R and S to 2."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.residuePoly",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the notation f_n for a member of the three polynomial families.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "At a natural level n, the P, R and S cases return polyP n, polyR n and polyS n respectively."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.spinCoeff",
+      "discipline": "physics",
+      "canonical_reference": "Nima Arkani-Hamed, Lorenz Eberhardt, Yu-tin Huang and Sebastian Mizera, On Unitarity of Tree-Level String Amplitudes, arXiv:2201.11575, partial wave expansion. See Definitions, λ = (D−3)/2 and b_J(f;D).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For arbitrary real D and a real polynomial f, this evaluates the coefficient family gegenbauerCoeff ((D−3)/2) f at the natural spin J. There is no inequality on D in the definition."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.IsPositiveIn",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the strict positivity condition for a family member in dimension D.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For each natural J satisfying IsAllowed f n J, the spin coefficient of residuePoly f n at D must be strictly greater than zero. There is no separate bound on D or n."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.criticalDimension",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the supremum defining D_f(n).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The extended real supremum includes 3 unconditionally and also every real D above 3 satisfying IsPositiveIn f n D. If no such D qualifies the value is 3, and an unbounded set gives positive infinity."
+    },
+    {
+      "decl": "SharpCriticalDimensionsStringResidues.positivityLevel",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work in Definitions, the least starting level N_f(D) of a positive tail.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The extended natural infimum ranges over N ≥ 1 for which IsPositiveIn f n D holds at every natural n ≥ N. An empty range gives infinity. The real argument D has no bound."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.IsAllowed",
+      "kind": "modulo_operator",
+      "justification": "Both natural remainders use divisor 2. Equality of remainders in P and remainder zero in R and S implement the specified parity tests."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.IsAllowed",
+      "kind": "nat_truncating_sub",
+      "justification": "The P upper bound and parity use the same natural predecessor. It is exact at every n ≥ 1. At n = 0 it becomes 0, outside the level range."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.criticalDimension",
+      "kind": "junk_value_api",
+      "justification": "The indexed supremum in EReal includes 3 even for an empty positivity set and allows an unbounded set. The equality with a finite endpoint is proved in lowest_spin_decides for large levels."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+      "kind": "division_operator",
+      "justification": "Natural n tends to infinity, so log n and its square are eventually strictly positive. Total division at n = 0 or 1 cannot affect this estimate."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+      "kind": "junk_value_api",
+      "justification": "The eventual real representative from lowest_spin_decides excludes infinite inputs to toReal on the tail, where n is also strictly positive for Real.log."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+      "kind": "nat_truncating_sub",
+      "justification": "The error is a difference of real numbers. The natural index is coerced before taking the logarithm."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms",
+      "kind": "junk_value_api",
+      "justification": "Each limit concerns sufficiently large natural levels. There the log has positive argument and the finite supremum from lowest_spin_decides is preserved by toReal."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms",
+      "kind": "nat_truncating_sub",
+      "justification": "All three subtractions take place in ℝ after converting the extended critical dimensions. The natural variable indexes the limits."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.finitely_many_failures",
+      "kind": "nat_truncating_sub",
+      "justification": "The predecessor witness is conditional on 1 < N. Thus N−1 is at least one and there is no assertion of a failure at level zero."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.gegenbauer",
+      "kind": "division_operator",
+      "justification": "The recurrence divides by the real image of j plus 2, which is at least 2 for every natural j."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.gegenbauer",
+      "kind": "nat_truncating_sub",
+      "justification": "The indices are j, j+1 and j+2. The recurrence subtracts polynomials over the reals."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.gegenbauerCoeff",
+      "kind": "junk_value_api",
+      "justification": "Classical.epsilon is total even without an expansion. For λ > 0, gegenbauer_expansion proves both uniqueness and reconstruction by the chosen family. This covers spin coefficients for D > 3."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.gegenbauer_generating_function",
+      "kind": "nat_truncating_sub",
+      "justification": "The quadratic base uses real subtraction and the exponent uses real negation. The natural summation index is a power and a polynomial index."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+      "kind": "division_operator",
+      "justification": "The rate is 1 or 2, so twice the rate cannot vanish. D and D² are positive eventually in the real limit."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+      "kind": "junk_value_api",
+      "justification": "For D > 3, eventual positivity and positivityLevel_exists give an attained natural level at least one. Thus toNat preserves it and its logarithm has positive input, including at level one."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents",
+      "kind": "division_operator",
+      "justification": "The exponent denominators are fixed nonzero numbers. Every scale is a product of positive exponentials, and last_exceptional_level ensures finite numerators on the tail."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowestIndex",
+      "kind": "modulo_operator",
+      "justification": "Modulo 2 selects the least natural number of the required parity for P. The divisor is fixed and nonzero."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowestIndex",
+      "kind": "nat_truncating_sub",
+      "justification": "At every level of lowest_allowed_index the difference n−1 is exact. Truncation at level zero extends the formula beyond that theorem."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowest_spin_decides",
+      "kind": "junk_value_api",
+      "justification": "The proof takes the maximum of eventual thresholds obtained with n ≥ 1. The logarithmic cutoff therefore has positive input on the common tail."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first",
+      "kind": "junk_value_api",
+      "justification": "The estimate is at natural infinity for each family. It is unchanged by the value of Real.log at zero, and the threshold witness comes from an eventually finite critical dimension."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first",
+      "kind": "nat_truncating_sub",
+      "justification": "Dc is real valued and its approximation is real valued. Their difference preserves either sign."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.polyP",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural upper endpoint equals the ordinary difference for n ≥ 1. The product is empty at n = 1 as specified and is also empty at n = 0 by truncation."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.polyR",
+      "kind": "division_operator",
+      "justification": "The scalar divisor n+1 is positive. At n ≥ 1 both polynomial divisors have nonzero slope and residue_polynomials proves exact divisibility of the full numerators. At zero both divisors are the constant 1."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.positivityLevel",
+      "kind": "junk_value_api",
+      "justification": "The infimum over eligible naturals is taken in ENat so an empty set gives infinity. positivityLevel_exists proves attainment with N ≥ 1 once a positive tail exists, and eventually_isPositiveIn supplies one for D > 3."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "kind": "division_operator",
+      "justification": "The scalar divisors 2, 3, 8 and n+1 are nonzero. The evaluation formula explicitly guards t+1 and u+1. Polynomial divisibility establishes cancellation without evaluating a fraction at a pole."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "kind": "junk_value_api",
+      "justification": "natDegree assigns zero to the zero polynomial. The P case with degree zero has the explicit identity P₁ = 1. All remaining asserted degrees for n ≥ 1 are strictly positive."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "kind": "nat_truncating_sub",
+      "justification": "The P degree and the parity exponent both use n−1 under the hypothesis 1 ≤ n, including the exact exponent zero at n = 1."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.spinCoeff",
+      "kind": "division_operator",
+      "justification": "The parameter is the real difference D−3 divided by the fixed nonzero real number 2."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.spinCoeff",
+      "kind": "nat_truncating_sub",
+      "justification": "D−3 is real subtraction. No subtraction is applied to the natural spin J."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+      "kind": "division_operator",
+      "justification": "The ratio denominator is a real exponential, hence strictly positive. The exponent fractions have fixed divisor 2."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+      "kind": "nat_truncating_sub",
+      "justification": "The proof applies level_between to P with lower bound 2. Eventually the index is finite and at least 2, so the natural predecessor before casting is the actual last failing level."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.tVar",
+      "kind": "division_operator",
+      "justification": "n is converted to a real before division by 2, preserving half-integral coefficients."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.tVar",
+      "kind": "nat_truncating_sub",
+      "justification": "X−1 is subtraction in the real polynomial ring. The level occurs in the scalar multiplier."
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.uVar",
+      "kind": "division_operator",
+      "justification": "The real image of n is divided by the constant 2. The minus sign negates the entire polynomial product."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0
+}

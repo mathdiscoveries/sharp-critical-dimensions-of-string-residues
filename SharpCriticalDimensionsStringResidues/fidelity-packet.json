@@ -1,0 +1,482 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [],
+          "name": "SharpCriticalDimensionsStringResidues.Family.P",
+          "type": "SharpCriticalDimensionsStringResidues.Family"
+        },
+        {
+          "arguments": [],
+          "name": "SharpCriticalDimensionsStringResidues.Family.R",
+          "type": "SharpCriticalDimensionsStringResidues.Family"
+        },
+        {
+          "arguments": [],
+          "name": "SharpCriticalDimensionsStringResidues.Family.S",
+          "type": "SharpCriticalDimensionsStringResidues.Family"
+        }
+      ],
+      "kind": "inductive",
+      "name": "SharpCriticalDimensionsStringResidues.Family",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.IsAllowed",
+      "type": "SharpCriticalDimensionsStringResidues.Family → ℕ → ℕ → Prop",
+      "value": "fun (x : SharpCriticalDimensionsStringResidues.Family) (x_1 x_2 : ℕ) =>\n  match x, x_1, x_2 with\n  | SharpCriticalDimensionsStringResidues.Family.P, n, J => J ≤ n - 1 ∧ J % 2 = (n - 1) % 2\n  | SharpCriticalDimensionsStringResidues.Family.R, n, J => J ≤ 2 * n ∧ J % 2 = 0\n  | SharpCriticalDimensionsStringResidues.Family.S, n, J => J ≤ 2 * n + 2 ∧ J % 2 = 0"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.IsPositiveIn",
+      "type": "SharpCriticalDimensionsStringResidues.Family → ℕ → ℝ → Prop",
+      "value": "fun (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ) (D : ℝ) =>\n  ∀ (J : ℕ),\n    SharpCriticalDimensionsStringResidues.IsAllowed f n J →\n      0 < SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) J"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.criticalDimension",
+      "type": "SharpCriticalDimensionsStringResidues.Family → ℕ → EReal",
+      "value": "fun (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ) =>\n  ⨆ (D : ℝ), ⨆ (_ : D = 3 ∨ 3 < D ∧ SharpCriticalDimensionsStringResidues.IsPositiveIn f n D), ↑D",
+      "value_typed": "fun (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ) =>\n  ⨆ (D : ℝ), ⨆ (_ : D = 3 ∨ 3 < D ∧ SharpCriticalDimensionsStringResidues.IsPositiveIn f n D), (↑D : EReal)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpCriticalDimensionsStringResidues.gegenbauer.eq_1",
+          "statement": "∀ (lam : ℝ), SharpCriticalDimensionsStringResidues.gegenbauer lam 0 = 1"
+        },
+        {
+          "name": "SharpCriticalDimensionsStringResidues.gegenbauer.eq_2",
+          "statement": "∀ (lam : ℝ), SharpCriticalDimensionsStringResidues.gegenbauer lam 1 = (Polynomial.C : ℝ → Polynomial ℝ) (2 * lam) * Polynomial.X"
+        },
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "SharpCriticalDimensionsStringResidues.gegenbauer.eq_3",
+          "statement": "∀ (lam : ℝ) (J : ℕ), SharpCriticalDimensionsStringResidues.gegenbauer lam J.succ.succ = (Polynomial.C : ℝ → Polynomial ℝ) (1 / ((↑J : ℝ) + 2)) * ((Polynomial.C : ℝ → Polynomial ℝ) (2 * ((↑J : ℝ) + 1 + lam)) * Polynomial.X * SharpCriticalDimensionsStringResidues.gegenbauer lam (J + 1) - (Polynomial.C : ℝ → Polynomial ℝ) ((↑J : ℝ) + 2 * lam) * SharpCriticalDimensionsStringResidues.gegenbauer lam J)"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.gegenbauer",
+      "type": "ℝ → ℕ → Polynomial ℝ",
+      "value": "fun (lam : ℝ) (x : ℕ) => Nat.brecOn x (SharpCriticalDimensionsStringResidues.gegenbauer._f lam)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpCriticalDimensionsStringResidues.gegenbauerCoeff.eq_1",
+          "statement": "∀ (lam : ℝ) (f : Polynomial ℝ), SharpCriticalDimensionsStringResidues.gegenbauerCoeff lam f = Classical.epsilon fun (b : ℕ →₀ ℝ) => f = SharpCriticalDimensionsStringResidues.gegenbauerSum lam b"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.gegenbauerCoeff",
+      "type": "ℝ → Polynomial ℝ → ℕ →₀ ℝ",
+      "value": "fun (lam : ℝ) (f : Polynomial ℝ) =>\n  Classical.epsilon fun (b : ℕ →₀ ℝ) => f = SharpCriticalDimensionsStringResidues.gegenbauerSum lam b"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.gegenbauerSum",
+      "type": "ℝ → (ℕ →₀ ℝ) → Polynomial ℝ",
+      "value": "fun (lam : ℝ) (b : ℕ →₀ ℝ) =>\n  b.sum fun (J : ℕ) (c : ℝ) => Polynomial.C c * SharpCriticalDimensionsStringResidues.gegenbauer lam J",
+      "value_typed": "fun (lam : ℝ) (b : ℕ →₀ ℝ) =>\n  b.sum fun (J : ℕ) (c : ℝ) =>\n    (Polynomial.C : ℝ → Polynomial ℝ) c * SharpCriticalDimensionsStringResidues.gegenbauer lam J"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.lowestIndex",
+      "type": "SharpCriticalDimensionsStringResidues.Family → ℕ → ℕ",
+      "value": "fun (x : SharpCriticalDimensionsStringResidues.Family) (x_1 : ℕ) =>\n  match x, x_1 with\n  | SharpCriticalDimensionsStringResidues.Family.P, n => (n - 1) % 2\n  | SharpCriticalDimensionsStringResidues.Family.R, x => 0\n  | SharpCriticalDimensionsStringResidues.Family.S, x => 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.polyP",
+      "type": "ℕ → Polynomial ℝ",
+      "value": "fun (n : ℕ) => ∏ j ∈ Finset.Icc 1 (n - 1), (SharpCriticalDimensionsStringResidues.tVar n + Polynomial.C ↑j)",
+      "value_typed": "fun (n : ℕ) =>\n  ∏ j ∈ Finset.Icc 1 (n - 1),\n    (SharpCriticalDimensionsStringResidues.tVar n + (Polynomial.C : ℝ → Polynomial ℝ) (↑j : ℝ))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.polyR",
+      "type": "ℕ → Polynomial ℝ",
+      "value": "fun (n : ℕ) =>\n  -(Polynomial.C (1 / (↑n + 1)) *\n          (SharpCriticalDimensionsStringResidues.tVar n * SharpCriticalDimensionsStringResidues.uVar n *\n            SharpCriticalDimensionsStringResidues.polyP n ^ 2) +\n        Polynomial.C ↑n * SharpCriticalDimensionsStringResidues.uVar n *\n            SharpCriticalDimensionsStringResidues.polyP n ^ 2 /\n          (SharpCriticalDimensionsStringResidues.tVar n + 1) +\n      Polynomial.C ↑n * SharpCriticalDimensionsStringResidues.tVar n *\n          SharpCriticalDimensionsStringResidues.polyP n ^ 2 /\n        (SharpCriticalDimensionsStringResidues.uVar n + 1))",
+      "value_typed": "fun (n : ℕ) =>\n  -((Polynomial.C : ℝ → Polynomial ℝ) (1 / ((↑n : ℝ) + 1)) *\n          (SharpCriticalDimensionsStringResidues.tVar n * SharpCriticalDimensionsStringResidues.uVar n *\n            SharpCriticalDimensionsStringResidues.polyP n ^ 2) +\n        (Polynomial.C : ℝ → Polynomial ℝ) (↑n : ℝ) * SharpCriticalDimensionsStringResidues.uVar n *\n            SharpCriticalDimensionsStringResidues.polyP n ^ 2 /\n          (SharpCriticalDimensionsStringResidues.tVar n + 1) +\n      (Polynomial.C : ℝ → Polynomial ℝ) (↑n : ℝ) * SharpCriticalDimensionsStringResidues.tVar n *\n          SharpCriticalDimensionsStringResidues.polyP n ^ 2 /\n        (SharpCriticalDimensionsStringResidues.uVar n + 1))"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.polyS",
+      "type": "ℕ → Polynomial ℝ",
+      "value": "fun (n : ℕ) => (Polynomial.X ^ 2 + 3) * SharpCriticalDimensionsStringResidues.polyR n"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.positivityLevel",
+      "type": "SharpCriticalDimensionsStringResidues.Family → ℝ → ℕ∞",
+      "value": "fun (f : SharpCriticalDimensionsStringResidues.Family) (D : ℝ) =>\n  ⨅ (N : ℕ), ⨅ (_ : 1 ≤ N ∧ ∀ (n : ℕ), N ≤ n → SharpCriticalDimensionsStringResidues.IsPositiveIn f n D), ↑N",
+      "value_typed": "fun (f : SharpCriticalDimensionsStringResidues.Family) (D : ℝ) =>\n  ⨅ (N : ℕ), ⨅ (_ : 1 ≤ N ∧ ∀ (n : ℕ), N ≤ n → SharpCriticalDimensionsStringResidues.IsPositiveIn f n D), (↑N : ℕ∞)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.rate",
+      "type": "SharpCriticalDimensionsStringResidues.Family → ℝ",
+      "value": "fun (x : SharpCriticalDimensionsStringResidues.Family) =>\n  match x with\n  | SharpCriticalDimensionsStringResidues.Family.P => 1\n  | SharpCriticalDimensionsStringResidues.Family.R => 2\n  | SharpCriticalDimensionsStringResidues.Family.S => 2"
+    },
+    {
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.residuePoly",
+      "type": "SharpCriticalDimensionsStringResidues.Family → ℕ → Polynomial ℝ",
+      "value": "fun (x : SharpCriticalDimensionsStringResidues.Family) =>\n  match (motive := SharpCriticalDimensionsStringResidues.Family → ℕ → Polynomial ℝ) x with\n  | SharpCriticalDimensionsStringResidues.Family.P => SharpCriticalDimensionsStringResidues.polyP\n  | SharpCriticalDimensionsStringResidues.Family.R => SharpCriticalDimensionsStringResidues.polyR\n  | SharpCriticalDimensionsStringResidues.Family.S => SharpCriticalDimensionsStringResidues.polyS"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpCriticalDimensionsStringResidues.spinCoeff.eq_1",
+          "statement": "∀ (D : ℝ) (f : Polynomial ℝ) (J : ℕ), SharpCriticalDimensionsStringResidues.spinCoeff D f J = (SharpCriticalDimensionsStringResidues.gegenbauerCoeff ((D - 3) / 2) f : ℕ → ℝ) J"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.spinCoeff",
+      "type": "ℝ → Polynomial ℝ → ℕ → ℝ",
+      "value": "fun (D : ℝ) (f : Polynomial ℝ) (J : ℕ) => (SharpCriticalDimensionsStringResidues.gegenbauerCoeff ((D - 3) / 2) f) J",
+      "value_typed": "fun (D : ℝ) (f : Polynomial ℝ) (J : ℕ) =>\n  (SharpCriticalDimensionsStringResidues.gegenbauerCoeff ((D - 3) / 2) f : ℕ → ℝ) J"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.tVar",
+      "type": "ℕ → Polynomial ℝ",
+      "value": "fun (n : ℕ) => Polynomial.C (↑n / 2) * (Polynomial.X - 1)",
+      "value_typed": "fun (n : ℕ) => (Polynomial.C : ℝ → Polynomial ℝ) ((↑n : ℝ) / 2) * (Polynomial.X - 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpCriticalDimensionsStringResidues.uVar",
+      "type": "ℕ → Polynomial ℝ",
+      "value": "fun (n : ℕ) => -(Polynomial.C (↑n / 2) * (Polynomial.X + 1))",
+      "value_typed": "fun (n : ℕ) => -((Polynomial.C : ℝ → Polynomial ℝ) ((↑n : ℝ) / 2) * (Polynomial.X + 1))"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.IsAllowed",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.IsAllowed",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.criticalDimension",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.finitely_many_failures",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.gegenbauerCoeff",
+      "details": [
+        "Classical.epsilon"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowestIndex",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowestIndex",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowest_spin_decides",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.polyP",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.polyR",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Polynomial",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.positivityLevel",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.spinCoeff",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.tVar",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpCriticalDimensionsStringResidues.uVar",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.critical_dimension_expansion",
+      "statement": "∀ (f : SharpCriticalDimensionsStringResidues.Family), (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension f n).toReal - (2 * SharpCriticalDimensionsStringResidues.rate f * (Real.log ↑n + Real.eulerMascheroniConstant) + 2 + 2 * ((riemannZeta 2).re + (riemannZeta 3).re) / Real.log ↑n)) =O[Filter.atTop] fun (n : ℕ) => 1 / Real.log ↑n ^ 2",
+      "statement_sha256": "7a2310445ebd90facc043704f4d030e16f926372a86de7844c1514070b447d43",
+      "statement_typed": "∀ (f : SharpCriticalDimensionsStringResidues.Family), (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension f n).toReal - (2 * SharpCriticalDimensionsStringResidues.rate f * (Real.log (↑n : ℝ) + Real.eulerMascheroniConstant) + 2 + 2 * ((riemannZeta 2).re + (riemannZeta 3).re) / Real.log (↑n : ℝ))) =O[Filter.atTop] fun (n : ℕ) => 1 / Real.log (↑n : ℝ) ^ 2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.critical_dimension_leading_terms",
+      "statement": "Filter.Tendsto (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension SharpCriticalDimensionsStringResidues.Family.P n).toReal - (2 * Real.log ↑n + 2 + 2 * Real.eulerMascheroniConstant)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension SharpCriticalDimensionsStringResidues.Family.R n).toReal - (4 * Real.log ↑n + 2 + 4 * Real.eulerMascheroniConstant)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension SharpCriticalDimensionsStringResidues.Family.S n).toReal - (4 * Real.log ↑n + 2 + 4 * Real.eulerMascheroniConstant)) Filter.atTop (nhds 0)",
+      "statement_sha256": "9140af72a5b8783c07cb4e417080a5057cd497f225febc473380e54c22db5f4c",
+      "statement_typed": "Filter.Tendsto (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension SharpCriticalDimensionsStringResidues.Family.P n).toReal - (2 * Real.log (↑n : ℝ) + 2 + 2 * Real.eulerMascheroniConstant)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension SharpCriticalDimensionsStringResidues.Family.R n).toReal - (4 * Real.log (↑n : ℝ) + 2 + 4 * Real.eulerMascheroniConstant)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (n : ℕ) => (SharpCriticalDimensionsStringResidues.criticalDimension SharpCriticalDimensionsStringResidues.Family.S n).toReal - (4 * Real.log (↑n : ℝ) + 2 + 4 * Real.eulerMascheroniConstant)) Filter.atTop (nhds 0)"
+    },
+    {
+      "name": "SharpCriticalDimensionsStringResidues.critical_dimension_three",
+      "statement": "SharpCriticalDimensionsStringResidues.criticalDimension SharpCriticalDimensionsStringResidues.Family.P 3 = 10",
+      "statement_sha256": "5efc6a74ea38876afb0cb303df72ed362b2bc9338bae2bd6cff1a467a830de38"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.finitely_many_failures",
+      "statement": "∀ (f : SharpCriticalDimensionsStringResidues.Family) (D : ℝ), 3 < D → {q : ℕ × ℕ | 1 ≤ q.1 ∧ SharpCriticalDimensionsStringResidues.IsAllowed f q.1 q.2 ∧ SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f q.1) q.2 ≤ 0}.Finite ∧ ∃ (N : ℕ), SharpCriticalDimensionsStringResidues.positivityLevel f D = ↑N ∧ (∀ (n J : ℕ), 1 ≤ n → SharpCriticalDimensionsStringResidues.IsAllowed f n J → SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) J ≤ 0 → n < N) ∧ (1 < N → ∃ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f (N - 1) J ∧ SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f (N - 1)) J ≤ 0)",
+      "statement_sha256": "d0ed3e3e2eef2e8916afffc540fec64a008210ba79da522977e02f1f0060fc8e",
+      "statement_typed": "∀ (f : SharpCriticalDimensionsStringResidues.Family) (D : ℝ), 3 < D → {q : ℕ × ℕ | 1 ≤ q.1 ∧ SharpCriticalDimensionsStringResidues.IsAllowed f q.1 q.2 ∧ SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f q.1) q.2 ≤ 0}.Finite ∧ ∃ (N : ℕ), SharpCriticalDimensionsStringResidues.positivityLevel f D = (↑N : ℕ∞) ∧ (∀ (n J : ℕ), 1 ≤ n → SharpCriticalDimensionsStringResidues.IsAllowed f n J → SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) J ≤ 0 → n < N) ∧ (1 < N → ∃ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f (N - 1) J ∧ SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f (N - 1)) J ≤ 0)"
+    },
+    {
+      "name": "SharpCriticalDimensionsStringResidues.gegenbauer_expansion",
+      "statement": "∀ (lam : ℝ), 0 < lam → ∀ (f : Polynomial ℝ), (∃! b : ℕ →₀ ℝ, f = SharpCriticalDimensionsStringResidues.gegenbauerSum lam b) ∧ f = SharpCriticalDimensionsStringResidues.gegenbauerSum lam (SharpCriticalDimensionsStringResidues.gegenbauerCoeff lam f)",
+      "statement_sha256": "30389e168d2896ab18adefe0d9f928ce2a22d20bec9b8c8f2c6136f3486be415"
+    },
+    {
+      "name": "SharpCriticalDimensionsStringResidues.gegenbauer_generating_function",
+      "statement": "∀ (lam : ℝ), 0 < lam → ∀ (x : ℝ), |x| ≤ 1 → ∀ (z : ℝ), |z| < 1 → HasSum (fun (J : ℕ) => Polynomial.eval x (SharpCriticalDimensionsStringResidues.gegenbauer lam J) * z ^ J) ((1 - 2 * x * z + z ^ 2) ^ (-lam))",
+      "statement_sha256": "0b6b3534464eaf972ec4757fe3b5fbc3eab0c82afeb67116cb015966117e4e93"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.last_exceptional_level",
+      "statement": "∀ (f : SharpCriticalDimensionsStringResidues.Family), (∀ (D : ℝ), 3 < D → SharpCriticalDimensionsStringResidues.positivityLevel f D ≠ ⊤) ∧ (fun (D : ℝ) => Real.log ↑(SharpCriticalDimensionsStringResidues.positivityLevel f D).toNat - ((D - 2) / (2 * SharpCriticalDimensionsStringResidues.rate f) - Real.eulerMascheroniConstant - 2 * ((riemannZeta 2).re + (riemannZeta 3).re) / D)) =O[Filter.atTop] fun (D : ℝ) => 1 / D ^ 2",
+      "statement_sha256": "e999d35da4b6c767e3f0c853fea5d7fe22bab07bb49db68e6f53e54d8dadff63",
+      "statement_typed": "∀ (f : SharpCriticalDimensionsStringResidues.Family), (∀ (D : ℝ), 3 < D → SharpCriticalDimensionsStringResidues.positivityLevel f D ≠ ⊤) ∧ (fun (D : ℝ) => Real.log (↑(SharpCriticalDimensionsStringResidues.positivityLevel f D).toNat : ℝ) - ((D - 2) / (2 * SharpCriticalDimensionsStringResidues.rate f) - Real.eulerMascheroniConstant - 2 * ((riemannZeta 2).re + (riemannZeta 3).re) / D)) =O[Filter.atTop] fun (D : ℝ) => 1 / D ^ 2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.last_exceptional_level_equivalents",
+      "statement": "Filter.Tendsto (fun (D : ℝ) => ↑(SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat / (Real.exp (-1 - Real.eulerMascheroniConstant) * Real.exp (D / 2))) Filter.atTop (nhds 1) ∧ Filter.Tendsto (fun (D : ℝ) => ↑(SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.R D).toNat / (Real.exp (-1 / 2 - Real.eulerMascheroniConstant) * Real.exp (D / 4))) Filter.atTop (nhds 1) ∧ Filter.Tendsto (fun (D : ℝ) => ↑(SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.S D).toNat / (Real.exp (-1 / 2 - Real.eulerMascheroniConstant) * Real.exp (D / 4))) Filter.atTop (nhds 1)",
+      "statement_sha256": "55509525633c9d73749c8ade75de3f53980b7f8b10dbaf1513aebc3067f44900",
+      "statement_typed": "Filter.Tendsto (fun (D : ℝ) => (↑(SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat : ℝ) / (Real.exp (-1 - Real.eulerMascheroniConstant) * Real.exp (D / 2))) Filter.atTop (nhds 1) ∧ Filter.Tendsto (fun (D : ℝ) => (↑(SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.R D).toNat : ℝ) / (Real.exp (-1 / 2 - Real.eulerMascheroniConstant) * Real.exp (D / 4))) Filter.atTop (nhds 1) ∧ Filter.Tendsto (fun (D : ℝ) => (↑(SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.S D).toNat : ℝ) / (Real.exp (-1 / 2 - Real.eulerMascheroniConstant) * Real.exp (D / 4))) Filter.atTop (nhds 1)"
+    },
+    {
+      "name": "SharpCriticalDimensionsStringResidues.lowest_allowed_index",
+      "statement": "∀ (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ), 1 ≤ n → IsLeast {J : ℕ | SharpCriticalDimensionsStringResidues.IsAllowed f n J} (SharpCriticalDimensionsStringResidues.lowestIndex f n)",
+      "statement_sha256": "75f129dfec1e06c5f6f8e9c797928e75caaa579bfc0f8aa7c3d6e31b5bca446c"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.lowest_spin_decides",
+      "statement": "∃ (n₀ : ℕ), ∀ (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ), n₀ ≤ n → ∃ (d : ℝ), SharpCriticalDimensionsStringResidues.criticalDimension f n = ↑d ∧ 3 < d ∧ d ≤ 2 * SharpCriticalDimensionsStringResidues.rate f * Real.log ↑n + 6 ∧ (∀ (D : ℝ), 3 < D → (SharpCriticalDimensionsStringResidues.IsPositiveIn f n D ↔ D < d)) ∧ SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 ∧ (∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → J ≠ SharpCriticalDimensionsStringResidues.lowestIndex f n → 0 < SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) J) ∧ (∀ (D : ℝ), 3 < D → D ≤ 2 * SharpCriticalDimensionsStringResidues.rate f * Real.log ↑n + 6 → SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 → D = d) ∧ ∀ (D : ℝ), d < D → D ≤ 2 * SharpCriticalDimensionsStringResidues.rate f * Real.log ↑n + 6 → SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) < 0",
+      "statement_sha256": "ec1b6450b8ad578ac5993ca14a600463747dedd86d08a46254ee5b151bd756be",
+      "statement_typed": "∃ (n₀ : ℕ), ∀ (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ), n₀ ≤ n → ∃ (d : ℝ), SharpCriticalDimensionsStringResidues.criticalDimension f n = (↑d : EReal) ∧ 3 < d ∧ d ≤ 2 * SharpCriticalDimensionsStringResidues.rate f * Real.log (↑n : ℝ) + 6 ∧ (∀ (D : ℝ), 3 < D → (SharpCriticalDimensionsStringResidues.IsPositiveIn f n D ↔ D < d)) ∧ SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 ∧ (∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → J ≠ SharpCriticalDimensionsStringResidues.lowestIndex f n → 0 < SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) J) ∧ (∀ (D : ℝ), 3 < D → D ≤ 2 * SharpCriticalDimensionsStringResidues.rate f * Real.log (↑n : ℝ) + 6 → SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 → D = d) ∧ ∀ (D : ℝ), d < D → D ≤ 2 * SharpCriticalDimensionsStringResidues.rate f * Real.log (↑n : ℝ) + 6 → SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) < 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.lowest_spin_fails_first",
+      "statement": "∃ (Dc : SharpCriticalDimensionsStringResidues.Family → ℕ → ℝ), (∀ (f : SharpCriticalDimensionsStringResidues.Family), ∀ᶠ (n : ℕ) in Filter.atTop, 3 < Dc f n ∧ (∀ (D : ℝ), 3 < D → ((∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → 0 < SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) J) ↔ D < Dc f n)) ∧ SharpCriticalDimensionsStringResidues.spinCoeff (Dc f n) (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 ∧ ∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → J ≠ SharpCriticalDimensionsStringResidues.lowestIndex f n → 0 < SharpCriticalDimensionsStringResidues.spinCoeff (Dc f n) (SharpCriticalDimensionsStringResidues.residuePoly f n) J) ∧ ∀ (f : SharpCriticalDimensionsStringResidues.Family), Filter.Tendsto (fun (n : ℕ) => Dc f n - (2 * SharpCriticalDimensionsStringResidues.rate f * (Real.log ↑n + Real.eulerMascheroniConstant) + 2)) Filter.atTop (nhds 0)",
+      "statement_sha256": "2fa5a40185502d91bcad1a7f142df5d10245f3bbe9961290046f92dfdda1b895",
+      "statement_typed": "∃ (Dc : SharpCriticalDimensionsStringResidues.Family → ℕ → ℝ), (∀ (f : SharpCriticalDimensionsStringResidues.Family), ∀ᶠ (n : ℕ) in Filter.atTop, 3 < Dc f n ∧ (∀ (D : ℝ), 3 < D → ((∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → 0 < SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) J) ↔ D < Dc f n)) ∧ SharpCriticalDimensionsStringResidues.spinCoeff (Dc f n) (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 ∧ ∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → J ≠ SharpCriticalDimensionsStringResidues.lowestIndex f n → 0 < SharpCriticalDimensionsStringResidues.spinCoeff (Dc f n) (SharpCriticalDimensionsStringResidues.residuePoly f n) J) ∧ ∀ (f : SharpCriticalDimensionsStringResidues.Family), Filter.Tendsto (fun (n : ℕ) => Dc f n - (2 * SharpCriticalDimensionsStringResidues.rate f * (Real.log (↑n : ℝ) + Real.eulerMascheroniConstant) + 2)) Filter.atTop (nhds 0)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.residue_polynomials",
+      "statement": "(∀ (n : ℕ), 1 ≤ n → (SharpCriticalDimensionsStringResidues.polyP n).natDegree = n - 1 ∧ (∀ (x : ℝ), Polynomial.eval (-x) (SharpCriticalDimensionsStringResidues.polyP n) = (-1) ^ (n - 1) * Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyP n)) ∧ SharpCriticalDimensionsStringResidues.tVar n + 1 ∣ Polynomial.C ↑n * SharpCriticalDimensionsStringResidues.uVar n * SharpCriticalDimensionsStringResidues.polyP n ^ 2 ∧ SharpCriticalDimensionsStringResidues.uVar n + 1 ∣ Polynomial.C ↑n * SharpCriticalDimensionsStringResidues.tVar n * SharpCriticalDimensionsStringResidues.polyP n ^ 2 ∧ (∀ (x t u : ℝ), t = ↑n * (x - 1) / 2 → u = -(↑n * (x + 1) / 2) → t + 1 ≠ 0 → u + 1 ≠ 0 → Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyR n) = -(t * u / (↑n + 1) + ↑n * u / (t + 1) + ↑n * t / (u + 1)) * Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyP n) ^ 2) ∧ (SharpCriticalDimensionsStringResidues.polyR n).natDegree = 2 * n ∧ (∀ (x : ℝ), Polynomial.eval (-x) (SharpCriticalDimensionsStringResidues.polyR n) = Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyR n)) ∧ (SharpCriticalDimensionsStringResidues.polyS n).natDegree = 2 * n + 2 ∧ ∀ (x : ℝ), Polynomial.eval (-x) (SharpCriticalDimensionsStringResidues.polyS n) = Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyS n)) ∧ SharpCriticalDimensionsStringResidues.polyP 1 = 1 ∧ SharpCriticalDimensionsStringResidues.polyR 1 = Polynomial.C (1 / 8) * (Polynomial.X ^ 2 + 15) ∧ SharpCriticalDimensionsStringResidues.polyR 2 = Polynomial.C (1 / 3) * (Polynomial.X ^ 4 + 11 * Polynomial.X ^ 2)",
+      "statement_sha256": "c4d31e68df49c0aad832927ebeb5f14f96c954bc0fe6c3067433685a5c980b6a",
+      "statement_typed": "(∀ (n : ℕ), 1 ≤ n → (SharpCriticalDimensionsStringResidues.polyP n).natDegree = n - 1 ∧ (∀ (x : ℝ), Polynomial.eval (-x) (SharpCriticalDimensionsStringResidues.polyP n) = (-1) ^ (n - 1) * Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyP n)) ∧ SharpCriticalDimensionsStringResidues.tVar n + 1 ∣ (Polynomial.C : ℝ → Polynomial ℝ) (↑n : ℝ) * SharpCriticalDimensionsStringResidues.uVar n * SharpCriticalDimensionsStringResidues.polyP n ^ 2 ∧ SharpCriticalDimensionsStringResidues.uVar n + 1 ∣ (Polynomial.C : ℝ → Polynomial ℝ) (↑n : ℝ) * SharpCriticalDimensionsStringResidues.tVar n * SharpCriticalDimensionsStringResidues.polyP n ^ 2 ∧ (∀ (x t u : ℝ), t = (↑n : ℝ) * (x - 1) / 2 → u = -((↑n : ℝ) * (x + 1) / 2) → t + 1 ≠ 0 → u + 1 ≠ 0 → Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyR n) = -(t * u / ((↑n : ℝ) + 1) + (↑n : ℝ) * u / (t + 1) + (↑n : ℝ) * t / (u + 1)) * Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyP n) ^ 2) ∧ (SharpCriticalDimensionsStringResidues.polyR n).natDegree = 2 * n ∧ (∀ (x : ℝ), Polynomial.eval (-x) (SharpCriticalDimensionsStringResidues.polyR n) = Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyR n)) ∧ (SharpCriticalDimensionsStringResidues.polyS n).natDegree = 2 * n + 2 ∧ ∀ (x : ℝ), Polynomial.eval (-x) (SharpCriticalDimensionsStringResidues.polyS n) = Polynomial.eval x (SharpCriticalDimensionsStringResidues.polyS n)) ∧ SharpCriticalDimensionsStringResidues.polyP 1 = 1 ∧ SharpCriticalDimensionsStringResidues.polyR 1 = (Polynomial.C : ℝ → Polynomial ℝ) (1 / 8) * (Polynomial.X ^ 2 + 15) ∧ SharpCriticalDimensionsStringResidues.polyR 2 = (Polynomial.C : ℝ → Polynomial ℝ) (1 / 3) * (Polynomial.X ^ 4 + 11 * Polynomial.X ^ 2)"
+    },
+    {
+      "name": "SharpCriticalDimensionsStringResidues.small_levels",
+      "statement": "∀ (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ), 3 ≤ n → n ≤ 20 ∨ f = SharpCriticalDimensionsStringResidues.Family.P ∧ n ≤ 40 → ∃ (d : ℝ), SharpCriticalDimensionsStringResidues.criticalDimension f n = ↑d ∧ 3 < d ∧ SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 ∧ (∀ (D : ℝ), 3 < D → D < d → 0 < SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n)) ∧ ∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → J ≠ SharpCriticalDimensionsStringResidues.lowestIndex f n → 0 < SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) J",
+      "statement_sha256": "3dde2cc5348b1eb086db2afc790c2e07980d2ff7f713d25e9f756c3c9a5232c9",
+      "statement_typed": "∀ (f : SharpCriticalDimensionsStringResidues.Family) (n : ℕ), 3 ≤ n → n ≤ 20 ∨ f = SharpCriticalDimensionsStringResidues.Family.P ∧ n ≤ 40 → ∃ (d : ℝ), SharpCriticalDimensionsStringResidues.criticalDimension f n = (↑d : EReal) ∧ 3 < d ∧ SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n) = 0 ∧ (∀ (D : ℝ), 3 < D → D < d → 0 < SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly f n) (SharpCriticalDimensionsStringResidues.lowestIndex f n)) ∧ ∀ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed f n J → J ≠ SharpCriticalDimensionsStringResidues.lowestIndex f n → 0 < SharpCriticalDimensionsStringResidues.spinCoeff d (SharpCriticalDimensionsStringResidues.residuePoly f n) J"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpCriticalDimensionsStringResidues.superstring_last_level",
+      "statement": "(∀ᶠ (D : ℝ) in Filter.atTop, IsGreatest {n : ℕ | 1 ≤ n ∧ ∃ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed SharpCriticalDimensionsStringResidues.Family.P n J ∧ SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly SharpCriticalDimensionsStringResidues.Family.P n) J ≤ 0} ((SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat - 1)) ∧ Filter.Tendsto (fun (D : ℝ) => ↑((SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat - 1) / Real.exp ((D - 2) / 2 - Real.eulerMascheroniConstant)) Filter.atTop (nhds 1) ∧ ∃ (c : ℝ), 0 < c ∧ ∀ᶠ (D : ℝ) in Filter.atTop, Real.exp (c * D) * Real.exp (Real.eulerMascheroniConstant * (D - 2) / 2) ≤ ↑((SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat - 1)",
+      "statement_sha256": "4639c7234e5e71cbdde35fa3244f3ef6df19ccfe1dd0becadbf9b0a79ce90936",
+      "statement_typed": "(∀ᶠ (D : ℝ) in Filter.atTop, IsGreatest {n : ℕ | 1 ≤ n ∧ ∃ (J : ℕ), SharpCriticalDimensionsStringResidues.IsAllowed SharpCriticalDimensionsStringResidues.Family.P n J ∧ SharpCriticalDimensionsStringResidues.spinCoeff D (SharpCriticalDimensionsStringResidues.residuePoly SharpCriticalDimensionsStringResidues.Family.P n) J ≤ 0} ((SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat - 1)) ∧ Filter.Tendsto (fun (D : ℝ) => (↑((SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat - 1) : ℝ) / Real.exp ((D - 2) / 2 - Real.eulerMascheroniConstant)) Filter.atTop (nhds 1) ∧ ∃ (c : ℝ), 0 < c ∧ ∀ᶠ (D : ℝ) in Filter.atTop, Real.exp (c * D) * Real.exp (Real.eulerMascheroniConstant * (D - 2) / 2) ≤ (↑((SharpCriticalDimensionsStringResidues.positivityLevel SharpCriticalDimensionsStringResidues.Family.P D).toNat - 1) : ℝ)"
+    }
+  ]
+}
