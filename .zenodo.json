@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "The lowest spin fails first: critical dimensions of superstring and heterotic residues",
+  "title": "Sharp critical dimensions of string residues",
   "description": "The level-n residues of a superstring amplitude (P_n) and of heterotic amplitudes of Cartan scalars (R_n and S_n) are explicit polynomials in the cosine of the scattering angle. A residue is positive in a real dimension D>3 if all its parity-allowed coefficients in the Gegenbauer polynomials with parameter (D-3)/2 are strictly positive. This Lean 4 package proves that for every sufficiently large n the lowest allowed spin fails first: the residue is positive exactly for 3<D<D_f(n), and at D_f(n) only the lowest allowed coefficient vanishes. As n→∞, D_f(n) = 2k(log n + γ) + 2 + 2(ζ(2)+ζ(3))/log n + O(1/log² n), with k=1 for P_n and k=2 for R_n and S_n. For each fixed real D>3 only finitely many allowed coefficients fail to be positive, and the last bad level is located as D→∞. The threshold for n is not computed. The theorems concern these residues, not full string amplitudes. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/sharp-critical-dimensions-of-string-residues",
   "upload_type": "software",
   "access_right": "open",
