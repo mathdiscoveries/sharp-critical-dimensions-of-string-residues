@@ -171,6 +171,16 @@
       "identifier": "https://dlmf.nist.gov",
       "relation": "references",
       "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1412.2525",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://www.mathtable.com/gr/",
+      "relation": "references",
+      "resource_type": "publication-book"
     }
   ],
   "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."

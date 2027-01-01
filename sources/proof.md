@@ -3,18 +3,16 @@
 > This package omits the external script described here. It includes `compute.py`.
 
 Notation is that of `target.md`. Throughout lambda = (D-3)/2 > 0, L = log n, and k = 1 for P_n, k = 2 for R_n and S_n.
-We use c, C > 0 for absolute constants that may change from line to line and σ for the signed window coordinate in (2.1). "n large" means n >= some absolute constant.
+Constants c, C > 0 are absolute and may change from line to line. "n large" means n >= some absolute constant.
 The only exception is made inside the arguments by sequences in Sections 4 and 5. There constants, O- and o-terms and the meaning of "n large" may depend on
 the sequence that is being treated. This is said again at those places, together with the reason why the thresholds in Propositions B1 and B2 are still absolute.
 A_n(x) = prod_{j=2}^{n-2} (t+j) for n >= 3 (empty product 1 for n = 3); it has degree n-3.
 
 **Plan.** Dimensions D near 2k log n correspond to lambda near kL. Section 1 collects tools. Section 2 treats allowed low spins J <= sqrt(n) L/20
-by comparing the integrands across the sign change at s = 1 on [0,2] and bounding the remaining tail.
-For large n the residue changes sign more than once on the full interval [-1,1] in x.
-In the window 2kL <= D <= 2kL+6, a nonnegative lowest coefficient forces the other allowed low spins to be positive. Section 3 computes the lowest
-coefficient. Sections 4 and 5 prove positivity for the allowed middle and high spins of P_n, P_n^2 and P_n A_n
-at lambda = m = ceil(kL + 3/2) for large n. Section 6 combines these. It transfers positivity to all allowed
-J > sqrt(n) L/20 for P_n, R_n and S_n throughout 3 < D <= 2kL + 6.
+by comparing the integrands across the sign change at s = 1 on [0,2], where x = 1-2s/n, and bounding the remaining tail. (For large n the residue changes sign more than once on the full interval [-1,1] in x.)
+In the window 2kL <= D <= 2kL+6 a nonnegative lowest coefficient then forces the other allowed low spins to be positive. Section 3 computes the lowest coefficient.
+Sections 4 and 5 prove, for large n, positivity for the allowed middle and high spins of P_n, P_n^2 and P_n A_n at the single value lambda = m = ceil(kL + 3/2).
+Section 6 combines these: it transfers positivity to P_n, R_n and S_n for all allowed J > sqrt(n) L/20 throughout 3 < D <= 2kL+6, and then proves the Theorem.
 
 ## 1. Tools
 
@@ -63,9 +61,9 @@ Finally t+j = nx/2 + (j-n/2) gives A_n(x) = P_{n-2}(nx/(n-2)).
 
 In this section and the next, lambda lies in the **window**
 
-    lambda = kL + σ - 1/2,   -1 <= σ <= 2.                                                              (2.1)
+    lambda = kL + sigma - 1/2,   -1 <= sigma <= 2.                                                      (2.1)
 
-This is 2kL <= D <= 2kL+6. Put a_* = lambda + 1/2 = kL + σ, J_1 = sqrt(n) L/20 and e = e(f_n).
+This is 2kL <= D <= 2kL+6. Here sigma is the coordinate in the window; it may be negative and is not one of the constants c. Put a_* = lambda + 1/2 = kL + sigma, J_1 = sqrt(n) L/20 and e = e(f_n).
 
 **Substitution.** Put x = 1-2s/n. Then t = -s, 1-x^2 = (4s/n)(1-s/n), and
 
@@ -135,14 +133,13 @@ if e = 1 then J >= 3 and r_e = 1/x <= 3/2 <= K/4. So r_J - r_e >= K/4 > 0 and rh
 Consider I_J - rho(1) I_e = int_0^{n/2} F w ( c_J - rho(1) c_e ) ds, the functions c being taken at 1-2s/n.
 
 * On [0,2] the integrand is F w c_e (rho(s)-rho(1)) >= 0, by (2.5) and because rho is decreasing. By (2.6) and c_e >= 1/2, the part [0,1] contributes at least (K/(4n)) rho(1) c Z/L.
-* On [1,n/2] the s-derivative of c_J - rho(1) c_e is at most (2/n)(K/2+1) <= 2K/n in modulus, and the function vanishes at s = 1. So on [2,n/2] it is at most (2K/n) s in modulus,
-  and the part [2,n/2] of the integral is at most (2K/n) T <= (2K/n) Z n^{-1/5} in modulus.
+* On [1,n/2] the s-derivative of c_J - rho(1) c_e is at most (2/n)(K/2+1) <= 2K/n in modulus, and the function vanishes at s = 1. So on [2,n/2] it is at most (2K/n)(s-1) <= (2K/n) s in modulus, and the part [2,n/2] of the integral is at most (2K/n) T <= (2K/n) Z n^{-1/5} in modulus.
 
 Therefore I_J - rho(1) I_e >= (K Z/n) ( c n^{-1/50}/L - 2 n^{-1/5} ) > 0 for n large. As I_e >= 0 and rho(1) > 0, I_J > 0. QED
 
 ## 3. The lowest coefficient
 
-**Proposition C.** Put M = k(L+gamma) and a_* = M + c', so c' = σ - k gamma is bounded. Uniformly in the window, b_e(f_n;lambda) is a positive multiple of
+**Proposition C.** Put M = k(L+gamma) and a_* = M + c', so c' = sigma - k gamma is bounded. Uniformly in the window, b_e(f_n;lambda) is a positive multiple of
 
     -c' + ( k zeta(2)(1 + 3c'/2) + k zeta(3) )/M + O(1/M^2).                                            (3.1)
 
@@ -165,7 +162,7 @@ Replacing int_0^2 by int_0^infinity for the Taylor polynomial costs O(Z' n^{-1/5
 
 Multiply by M. QED
 
-**Consequences.** Since 0 < k gamma < 1.2, for n large b_e > 0 at σ = -1 and b_e < 0 at σ = 2. Any zero of b_e in the window has c' = O(1/M), and then (3.1) gives
+**Consequences.** Since 0 < k gamma < 1.2, for n large b_e > 0 at sigma = -1 and b_e < 0 at sigma = 2. Any zero of b_e in the window has c' = O(1/M), and then (3.1) gives
 
     c' = k(zeta(2)+zeta(3))/M + O(M^{-2}) = (zeta(2)+zeta(3))/log n + O(1/(log n)^2).                      (3.2)
 
@@ -253,8 +250,9 @@ So the integrand of (4.4), with prod dq_i/q_i = prod d omega_i, equals e^{kr} H(
 
     prod_i exp( q_i - r - b omega_i ) * e^{-delta omega_2} * e^{E_1}.
 
-*Majorant.* The bound for |E_1| in (4.5) is a sum over i, and its term with |omega_i|^2 is assigned to the factor with index i. On the circle, Re(q_i - r - b omega_i) = -r(1-cos phi_i) <= -2r phi_i^2/pi^2, and this term is at most C(r/L) phi_i^2. On the rays, b >= -1 gives Re(q_i-r-b omega_i) <= -r e^{l_i} - r + l_i,
-and the term is at most C(r/L)(l_i^2+pi^2) <= r/2 for n large. As |e^{-delta omega_2}| <= 1, for n large the modulus is at most prod_i mu(omega_i), where
+*Majorant.* The bound for |E_1| in (4.5) is a sum over i, and its term C(r/L)|omega_i|^2 is assigned to the factor with index i. (For k = 2, |E_1| itself need not be bounded by one of these terms alone.)
+On the circle, Re(q_i - r - b omega_i) = -r(1-cos phi_i) <= -2r phi_i^2/pi^2, and the i-th term is C(r/L) phi_i^2. On the rays, b >= -1 gives Re(q_i-r-b omega_i) <= -r e^{l_i} - r + l_i,
+and the i-th term is C(r/L)(l_i^2+pi^2) <= r/2 for n large, because l_i <= 2 log L. As |e^{-delta omega_2}| <= 1, for n large the modulus is at most prod_i mu(omega_i), where
 
     mu = exp(-c r phi^2) on the circle,   mu = exp(-r e^l - r/2 + l) on the rays.                           (4.6)
 
@@ -389,10 +387,10 @@ Hence log N_f(D) = D/(2k)+O(1), and substituting this in the third term, log N_f
   the zero x = 1-2/n nearest to forward scattering. Squaring the open-string factor doubles the decay rate, and so doubles the leading term 2 log n of the critical dimension. By (b) the ratio D_R(n)/D_P(n) tends to 2, and D_R(n) - 2 D_P(n) tends to -2.
 * **Harmonic numbers.** Since log n + gamma = H_n + O(1/n), where H_n = 1+1/2+...+1/n, (b) reads D_f(n) = 2k H_n + 2 + 2(zeta(2)+zeta(3))/H_n + O(1/log^2 n).
 * **Published expectation.** arXiv:2201.11575, Section 4.3.1, estimates from two terms of a fixed-spin expansion that positivity of the superstring coefficients should set in at n of order e^{gamma(D-2)/2}.
-  That expansion has coefficients growing with D. When D and log n grow together the relevant quantity is 1/Gamma(1-s) at s = (D-2)/(2 log n), which stays positive until s = 1. This gives only the leading scale, log n close to (D-2)/2. The shift -gamma in the level e^{(D-2)/2 - gamma} of part (c) comes from the rate M = k(log n + gamma) in Section 3 and from the inversion in Section 6.
-* **Numbers.** The external script, which is not included here, brackets D_f(n) in exact rational arithmetic for small n, namely for P_n with 3 <= n <= 40 and n = 100 and for R_n and S_n with 3 <= n <= 20. These brackets come from the signs of all allowed coefficients at two rational dimensions and from (M1), (M2). The paper's `compute.py` also brackets these critical dimensions. For the consecutive small-level ranges its intervals have width 2^{-14} in D. At n = 100 it checks the two specified rational bounds.
-  For larger n, up to 10^20, the program finds in floating-point arithmetic a zero of the lowest coefficient close to the value (3.3), as a change of sign of the integral (2.2), and compares it with (3.3). It does not show that this zero is the first one, and it does not look at the other spins there. So these numbers illustrate (3.3); they are not computed values of D_f(n) or of N_f(D).
-* **Constants, brackets and zeros in the program.** The external script compares the numerical constants used above: 2-log 2 > 1.306 and log 30 < 5 for Lemma 2.1, 32/200 < 0.8, as an inequality of rational numbers, for the sign of r'(x_0) in the proof of Lemma 2.2, and 2 gamma < 1.2 for the signs of b_e at σ = -1 and σ = 2 in Section 3.
+  That expansion has coefficients growing with D. When D and log n grow together the relevant quantity is 1/Gamma(1-s) at s = (D-2)/(2 log n), which stays positive until s = 1. This gives only the leading scale, log n close to (D-2)/2. The shift -gamma in the level e^{(D-2)/2 - gamma} of part (c) comes from the rate M = k(log n + gamma) in Section 3, here with k = 1, and from the inversion in Section 6.
+* **Numbers.** The external script, which is not included here, brackets D_f(n) in exact rational arithmetic for small n, namely for P_n with 3 <= n <= 40 and n = 100 and for R_n and S_n with 3 <= n <= 20. These brackets come from the signs of all allowed coefficients at two rational dimensions and from (M1), (M2). The paper's own program, `compute.py`, also brackets these critical dimensions. As the paper describes it, its intervals for the consecutive small levels have width 2^{-14} in D, and at n = 100 it checks separate bounds for D_P(100).
+  For larger n, up to 10^20, the external script finds in floating-point arithmetic a zero of the lowest coefficient close to the value (3.3), as a change of sign of the integral (2.2), and compares it with (3.3). It does not show that this zero is the first one, and it does not look at the other spins there. So these numbers illustrate (3.3); they are not computed values of D_f(n) or of N_f(D).
+* **Constants, brackets and zeros in the program.** The external script compares the numerical constants used above: 2-log 2 > 1.306 and log 30 < 5 for Lemma 2.1, 32/200 < 0.8, as an inequality of rational numbers, for the sign of r'(x_0) in the proof of Lemma 2.2, and 2 gamma < 1.2 for the signs of b_e at sigma = -1 and sigma = 2 in Section 3.
   For P_n with 3 <= n <= 40 and for R_n and S_n with 3 <= n <= 20 it bisects in lambda and ends with rational numbers lo < hi, hi-lo = 2^{-17}, such that all allowed coefficients are positive at lambda = lo, while at lambda = hi the lowest one is <= 0 and all others are positive.
   Since D = 2 lambda+3, (M1) and continuity give 2 lo+3 < D_f(n) <= 2 hi+3. For these levels, the intervals from the external script have length 2^{-16} in D, while the wider intervals from `compute.py` mentioned above have length 2^{-14} in D. By (M2) only the lowest coefficient vanishes at D_f(n). For P_3 the right end is attained: hi = 7/2 and D_P(3) = 10.
   For P_29, P_40 and R_20 the program also finds a zero of the lowest coefficient from the integral (2.2) in floating-point arithmetic. It compares this zero, with a margin of 2*10^{-7} on each side, with both ends 2 lo+3 and 2 hi+3 of the exact interval, and the zero lies between them.
